@@ -54,12 +54,8 @@ export function StartFormV2({ locale = 'ja' }: StartFormV2Props) {
     }
   }, [locale, i18n]);
 
-  // 分析画面への動的パス生成
-  const getAnalysisPath = () => {
-    if (locale === 'en') return '/en/analysis';
-    if (locale === 'zh') return '/zh/analysis';
-    return '/analysis'; // 日本語はデフォルト
-  };
+  // 分析画面への動的パス生成（OSS版はロケール別ルーティングなし）
+  const getAnalysisPath = () => '/analysis';
 
   const [industry, setIndustry] = useState<IndustryKey | ''>('');
   const [analysisApproach, setAnalysisApproach] = useState<AnalysisApproach>('auto');
@@ -120,7 +116,7 @@ export function StartFormV2({ locale = 'ja' }: StartFormV2Props) {
   };
 
   /**
-   * 分析開始処理
+   * 手動分析開始処理
    */
   const handleStart = () => {
     if (!validate()) return;
@@ -130,6 +126,36 @@ export function StartFormV2({ locale = 'ja' }: StartFormV2Props) {
 
     startNewAnalysis(industry as IndustryKey, cleanedProblem, frameworkId);
     router.push(getAnalysisPath());
+  };
+
+  /**
+   * AI自動分析を実行
+   */
+  const handleAutoAnalysis = () => {
+    if (!validate()) return;
+
+    const problemValidation = validateProblemInput(problem);
+    const cleanedProblem = problemValidation.cleanedValue || problem.trim();
+
+    startNewAnalysis(industry as IndustryKey, cleanedProblem, frameworkId);
+
+    const queryParams = new URLSearchParams({
+      industry: industry as string,
+      problem: cleanedProblem,
+      frameworkId,
+      analysisMode,
+      generating: 'true'
+    });
+
+    sessionStorage.setItem('autoAnalysisRequest', JSON.stringify({
+      industry,
+      problem: cleanedProblem,
+      frameworkId,
+      analysisMode,
+      ...(analysisApproach === 'custom' && customAnalysisFocus ? { customAnalysisFocus } : {}),
+    }));
+
+    router.push(`/auto-analysis?${queryParams.toString()}`);
   };
 
   // 業種別サンプル問題データ（多言語対応）
@@ -751,10 +777,34 @@ export function StartFormV2({ locale = 'ja' }: StartFormV2Props) {
               </AlertDescription>
             </Alert>
 
-            {/* 分析開始ボタン */}
+            {/* AI自動分析ボタン（おすすめ） */}
+            <div className="p-4 border-2 border-blue-400 bg-gradient-to-r from-blue-50 via-indigo-50 to-purple-50 rounded-xl">
+              <div className="flex items-center justify-center space-x-2 mb-2">
+                <Zap className="h-5 w-5 text-blue-600" />
+                <h3 className="font-bold text-blue-800">{t('analysis:form.auto_analysis_title', 'AI完全自動分析')}</h3>
+                <span className="text-xs bg-blue-600 text-white px-2 py-0.5 rounded-full font-medium">
+                  {t('analysis:form.recommended', 'おすすめ')}
+                </span>
+              </div>
+              <p className="text-sm text-gray-600 mb-3 text-center">
+                {t('analysis:form.auto_analysis_description', 'AIが問題を分析し、なぜなぜツリーと対策を自動生成します')}
+              </p>
+              <Button
+                onClick={handleAutoAnalysis}
+                size="lg"
+                className="w-full bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white"
+                data-testid="auto-analysis-button"
+              >
+                <Zap className="w-4 h-4 mr-2" />
+                {t('analysis:form.auto_analysis_button', 'AIで自動分析を開始')}
+              </Button>
+            </div>
+
+            {/* 手動分析開始ボタン */}
             <Button
               onClick={handleStart}
               size="lg"
+              variant="outline"
               className="w-full"
               data-testid="start-analysis-button"
             >

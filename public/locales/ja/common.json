@@ -1,5 +1,5 @@
 {
-  "app_name": "WhyTrace Connect",
+  "app_name": "WhyTrace OSS",
   "app_description": "AI支援なぜなぜ分析ツール",
   "tagline": "問題の根本原因を効率的に特定",
   
@@ -260,7 +260,7 @@
   "tutorial": {
     "guide_title": "使い方ガイド - 問題発生から対策完了まで",
     "guide_description": "問題の入力から対策の完了まで、ボタンの操作手順を詳しく説明します",
-    "welcome_title": "WhyTrace Connectへようこそ！",
+    "welcome_title": "WhyTrace OSSへようこそ！",
     "welcome_description": "画面のどこを操作すれば何ができるか、5つのステップで分かりやすく説明します。初めての方でも迷わず対策まで完了できます。",
     "step_1_title": "①問題の入力 - 「業種選択」と「問題入力」",
     "step_1_description": "【操作方法】左上の「業種」ドロップダウンで業種を選び、下の大きなテキストボックスに発生している問題を入力します。入力後「分析開始」ボタンを押してください。具体的な数値や状況を書くとAIがより正確に分析します。",
@@ -321,7 +321,7 @@
     }
   },
   
-  "app_title": "WhyTrace Connect",
+  "app_title": "WhyTrace OSS",
   "app_subtitle": "AI支援なぜなぜ分析ツール",
   
   "home": {
@@ -368,7 +368,7 @@
     "hero": {
       "badge": "思考を構造化するAIツール",
       "title": "なぜ？を5回で、本当の答えへ。",
-      "app_name": "WhyTrace Connect",
+      "app_name": "WhyTrace OSS",
       "description_1": "ChatGPTは「答え」を提供。WhyTraceは「考え方」を導きます。",
       "description_2": "あらゆる問題を5階層で構造化し、根本原因と解決策を発見。",
       "start_free": "無料で始める",
@@ -479,7 +479,7 @@
       }
     },
     "cta": {
-      "title": "思考も解決策も、WhyTrace Connectから。",
+      "title": "思考も解決策も、WhyTrace OSSから。",
       "subtitle": "「なんとなく」を「明確に」変える。構造化された思考で、本当の答えを見つけよう",
       "button": "無料で思考を整理する"
     },
@@ -497,7 +497,7 @@
       "privacy_policy": "プライバシーポリシー",
       "developer_info": "開発者情報",
       "terms": "利用規約",
-      "copyright": "© 2024 WhyTrace Connect. All rights reserved."
+      "copyright": "© 2024 WhyTrace OSS. All rights reserved."
     }
   },
   
@@ -714,7 +714,7 @@
 
   "howto": {
     "badge": "使い方ガイド",
-    "title": "WhyTrace Connectの使い方",
+    "title": "WhyTrace OSSの使い方",
     "subtitle": "AI支援なぜなぜ分析で問題の根本原因を効率的に特定",
     "benefits": {
       "title": "提供される機能と効果",

@@ -12,7 +12,7 @@ export const MAX_BRANCHES_PER_NODE = 8;
 /**
  * 分析ツリー全体の最大ノード数
  */
-export const MAX_TOTAL_NODES = 40;
+export const MAX_TOTAL_NODES = 80;
 
 /**
  * 最大分析深度（5Why + 追加層）

@@ -170,7 +170,7 @@
   "tutorial": {
     "guide_title": "User Guide - From Problem to Solution",
     "guide_description": "Detailed button operations from problem input to countermeasure completion",
-    "welcome_title": "Welcome to WhyTrace Connect!",
+    "welcome_title": "Welcome to WhyTrace OSS!",
     "welcome_description": "We'll explain which parts of the screen to operate and what you can do in 5 clear steps. Even first-time users can complete the analysis to countermeasures without getting lost.",
     "step_1_title": "① Problem Input - 'Industry Selection' and 'Problem Input'",
     "step_1_description": "[How to operate] Select your industry from the 'Industry' dropdown at the top left, then enter the problem in the large text box below. Click the 'Start Analysis' button after input. Writing specific numbers and situations helps AI analyze more accurately.",
@@ -324,7 +324,7 @@
     "hero": {
       "badge": "AI Tool for Structured Thinking",
       "title": "5 Whys to Real Answers.",
-      "app_name": "WhyTrace Connect",
+      "app_name": "WhyTrace OSS",
       "description_1": "ChatGPT gives you answers. WhyTrace guides your thinking process.",
       "description_2": "Structure any problem into 5 layers and discover root causes with solutions.",
       "start_free": "Start Free",
@@ -435,7 +435,7 @@
       }
     },
     "cta": {
-      "title": "Thinking and Solutions, from WhyTrace Connect.",
+      "title": "Thinking and Solutions, from WhyTrace OSS.",
       "subtitle": "Turn \"vague\" into \"clear\". Find real answers through structured thinking",
       "button": "Organize Your Thoughts Free"
     },
@@ -453,7 +453,7 @@
       "privacy_policy": "Privacy Policy",
       "developer_info": "Developer Info",
       "terms": "Terms of Service",
-      "copyright": "© 2024 WhyTrace Connect. All rights reserved."
+      "copyright": "© 2024 WhyTrace OSS. All rights reserved."
     }
   },
   
@@ -645,7 +645,7 @@
 
   "howto": {
     "badge": "User Guide",
-    "title": "How to Use WhyTrace Connect",
+    "title": "How to Use WhyTrace OSS",
     "subtitle": "Efficiently identify root causes with AI-powered 5 Why analysis",
     "benefits": {
       "title": "Features and Benefits",

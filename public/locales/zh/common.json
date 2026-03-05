@@ -51,7 +51,7 @@
   "tutorial": {
     "guide_title": "使用指南 - 从问题到解决方案",
     "guide_description": "从问题输入到对策完成的详细操作说明",
-    "welcome_title": "欢迎使用 WhyTrace Connect！",
+    "welcome_title": "欢迎使用 WhyTrace OSS！",
     "welcome_description": "我们将通过5个清晰的步骤向您说明如何操作屏幕的各个部分。即使是首次使用的用户也能顺利完成分析到对策。",
     "skip_tutorial": "跳过此指南",
     "start_tutorial": "查看操作指南",
@@ -196,7 +196,7 @@
     "hero": {
       "badge": "结构化思维AI工具",
       "title": "5个为什么，找到真正答案。",
-      "app_name": "WhyTrace Connect",
+      "app_name": "WhyTrace OSS",
       "description_1": "ChatGPT提供答案。WhyTrace引导你的思考过程。",
       "description_2": "将任何问题结构化为5个层次，发现根本原因和解决方案。",
       "start_free": "免费开始",
@@ -307,7 +307,7 @@
       }
     },
     "cta": {
-      "title": "思维与解决方案，来自 WhyTrace Connect。",
+      "title": "思维与解决方案，来自 WhyTrace OSS。",
       "subtitle": "将\"模糊\"变为\"清晰\"。通过结构化思维找到真正答案",
       "button": "免费整理思路"
     },
@@ -325,13 +325,13 @@
       "privacy_policy": "隐私政策",
       "developer_info": "开发者信息",
       "terms": "服务条款",
-      "copyright": "© 2024 WhyTrace Connect. 保留所有权利。"
+      "copyright": "© 2024 WhyTrace OSS. 保留所有权利。"
     }
   },
 
   "howto": {
     "badge": "使用指南",
-    "title": "WhyTrace Connect 使用方法",
+    "title": "WhyTrace OSS 使用方法",
     "subtitle": "通过AI辅助5Why分析高效识别根本原因",
     "benefits": {
       "title": "功能与效果",

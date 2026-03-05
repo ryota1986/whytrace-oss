@@ -5,6 +5,9 @@
 
 # testing
 /coverage
+/test-results/
+/e2e/screenshots/
+/playwright-report/
 
 # next.js
 /.next/

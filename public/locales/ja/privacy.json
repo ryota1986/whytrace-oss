@@ -3,7 +3,7 @@
     "title": "プライバシーポリシー",
     "last_updated": "最終更新日",
     "consent": {
-      "title": "WhyTrace Connectへようこそ",
+      "title": "WhyTrace OSSへようこそ",
       "description": "本サービスを利用するには、以下の内容に同意していただく必要があります",
       "important_warning": "重要: 機密情報に関する注意",
       "warning_detail": "本サービスは分析内容をOpenAI社のAPIに送信します。企業秘密、個人情報、その他の機密情報は入力しないでください。",

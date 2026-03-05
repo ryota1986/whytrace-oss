@@ -100,7 +100,7 @@ import { logger } from '@/lib/logger';
 import { getCategoryColorClasses, getCategoryDisplayLabel } from '@/lib/frameworks';
 
 // Static depth limit for OSS version
-const DEPTH_LIMIT = 5;
+const DEPTH_LIMIT = 8;
 
 // Create context to pass generateCountermeasures function
 const AnalysisViewContext = React.createContext<{ generateCountermeasures: (node: any) => void } | null>(null);
@@ -1360,7 +1360,7 @@ function AnalysisViewV2Inner({ locale = 'ja' }: { locale?: 'ja' | 'en' | 'zh' })
                 <Layers className="h-3 w-3 lg:h-4 lg:w-4 text-gray-500" />
                 <span className="text-gray-600 hidden sm:inline">{t('analysis_flow.node_count')}:</span>
                 <span className="text-gray-600 sm:hidden">{t('analysis_flow.node_count')}:</span>
-                <span className="font-semibold">{stats.totalNodes}/50</span>
+                <span className="font-semibold">{stats.totalNodes}/80</span>
               </div>
               <Separator orientation="vertical" className="h-3 lg:h-4 hidden sm:block" />
               <div className="flex items-center gap-1 lg:gap-2">
