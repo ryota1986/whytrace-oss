@@ -1,0 +1,60 @@
+{
+  "privacy": {
+    "title": "Privacy Policy",
+    "last_updated": "Last Updated",
+    "consent": {
+      "title": "Welcome to Quick 5-Why AI",
+      "description": "To use this service, you must agree to the following terms",
+      "important_warning": "Important: Confidential Information Notice",
+      "warning_detail": "This service sends analysis content to OpenAI's API. Do not enter trade secrets, personal information, or other confidential data.",
+      "ai_explanation": "How AI Analysis Works",
+      "data_sent": "This service sends the following information to OpenAI API for analysis:",
+      "data_types": {
+        "industry": "Industry information",
+        "problem": "Problem description",
+        "causes": "Causes entered at each stage"
+      },
+      "data_retention": "**Sent data is used only for analysis, never for OpenAI training, and will be deleted by OpenAI after 30 days.**",
+      "data_storage": "Data Storage",
+      "storage_detail": "Analysis history is stored in your device's local storage. It is not saved on our servers. You can delete it anytime from your browser settings.",
+      "checkboxes": {
+        "privacy_terms": "I agree to the Privacy Policy and Terms of Service",
+        "data_submission": "I understand and agree that data will be sent to OpenAI API for analysis (analysis only, no training, deleted after 30 days)",
+        "age_confirmation": "I confirm that I am 13 years or older"
+      },
+      "buttons": {
+        "decline": "Decline",
+        "accept": "Accept and Start"
+      }
+    }
+  },
+  
+  "terms": {
+    "title": "Terms of Service",
+    "last_updated": "Last Updated"
+  },
+  
+  "settings": {
+    "title": "Settings",
+    "privacy_settings": "Privacy Settings",
+    "privacy_description": "Privacy and data settings",
+    "consent_date": "Consent Date",
+    "consent_info": "Privacy Policy Consent",
+    "data_management": "Data Management",
+    "data_description": "Manage stored data",
+    "delete_warning": "Data is stored in your device's local storage. Deleting will remove all analysis history and cannot be recovered.",
+    "delete_all_data": "Delete All Data",
+    "delete_confirmation": "Final Confirmation",
+    "delete_confirm_message": "Are you sure you want to delete all data? This action cannot be undone.",
+    "delete_success": "Deletion Complete",
+    "delete_success_message": "All data has been successfully deleted. Redirecting to homepage...",
+    "app_info": "Application Information",
+    "version": "Version",
+    "last_update": "Last Update"
+  },
+
+  "protection_enabled": "Privacy Protection Enabled",
+  "protection_disabled": "Privacy Protection Disabled",
+  "protection_active": "Privacy Protection Active",
+  "will_be_masked": "Personal information will be automatically masked"
+}

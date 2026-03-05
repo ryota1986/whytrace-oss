@@ -1,0 +1,241 @@
+{
+  "form": {
+    "title": "新しい分析を開始",
+    "description": "業種と解決したい問題を入力してください",
+    "industry_label": "業種",
+    "industry_placeholder": "業種を選択してください",
+    "problem_label": "解決したい問題",
+    "problem_placeholder": "例: 製品Aの不良率が先月比で2%上昇し、顧客クレームが増加している",
+    "problem_hint": "10文字以上200文字以内で具体的に記述してください",
+    "sample_problem": "製品Aの不良率が先月比で2%上昇し、顧客クレームが増加している。品質管理部門での検査体制も見直したが改善されていない。",
+    "sample_button": "サンプル問題を試す",
+    "sample_hint": "初めての方は、サンプル問題で試してみましょう",
+    "start_button": "分析を開始",
+    "iso_compliance": "",
+    "errors": {
+      "industry_required": "業種を選択してください",
+      "problem_required": "問題を入力してください",
+      "problem_too_short": "問題は10文字以上で入力してください",
+      "problem_too_long": "問題は200文字以内で入力してください"
+    }
+  },
+  "start_form": {
+    "title": "新しい分析を開始",
+    "description": "業種と解決したい問題を入力してください",
+    "industry_label": "業種",
+    "industry_placeholder": "業種を選択してください",
+    "problem_label": "解決したい問題",
+    "problem_placeholder": "例: 製品Aの不良率が先月比で2%上昇し、顧客クレームが増加している",
+    "problem_hint": "10文字以上200文字以内で具体的に記述してください",
+    "sample_problem": "サンプル問題を入力",
+    "sample_hint": "初めての方は、サンプル問題で試してみましょう",
+    "start_button": "分析を開始",
+    "iso_compliance": ""
+  },
+  
+  "industries": {
+    "manufacturing": "製造業",
+    "automotive": "自動車産業",
+    "electronics": "電機・電子",
+    "chemical": "化学工業",
+    "food": "食品製造",
+    "pharmaceutical": "製薬",
+    "logistics": "物流・倉庫",
+    "construction": "建設業",
+    "it": "IT・ソフトウェア",
+    "other": "その他"
+  },
+  
+  "analysis_view": {
+    "generating": "原因を分析中...",
+    "select_cause": "最も関連性の高い原因を選択してください",
+    "depth_label": "分析深度",
+    "complete_analysis": "現在の深さで分析を完了",
+    "explore_next": "次の原因を探る",
+    "min_depth_warning": "最低2段階の分析が必要です",
+    "max_depth_reached": "最大深度に到達しました"
+  },
+  
+  "cause_categories": {
+    "human": "人的要因",
+    "machine": "設備・機械",
+    "method": "方法・手順",
+    "material": "材料・部品",
+    "measurement": "測定・検査",
+    "environment": "環境"
+  },
+  
+  "completion": {
+    "title": "分析完了",
+    "root_cause": "根本原因",
+    "action_plan": "対策案",
+    "generate_report": "レポート生成",
+    "new_analysis": "新しい分析を開始"
+  },
+  
+  "warnings": {
+    "confidential_title": "重要: 機密情報に関する注意",
+    "confidential_message": "本サービスは分析内容をOpenAI社のAPIに送信します。OpenAIの学習には一切用いられません。企業秘密、個人情報、その他の機密情報は入力しないでください。",
+    "data_submission_title": "データ送信の確認",
+    "data_submission_message": "AI分析のため、以下のデータがOpenAI APIに送信されます",
+    "understand_and_agree": "上記の内容を理解し、データの送信に同意します"
+  },
+
+  "cause_candidates": "原因候補",
+  "select_from_ai": "AI生成の候補から最も関連性の高い原因を選択してください",
+  "perspective_help": "分析視点ヘルプ",
+  "perspective_guide": "分析視点ガイド",
+  "focus_areas": "注目領域",
+  "key_questions": "主要な質問",
+  "current_level": "現在のレベル",
+  "select_node_to_add": "手動候補を追加するノードを選択してください",
+  "add_manual_candidate": "手動候補を追加",
+  "enter_cause": "原因の説明を入力...",
+  "add_candidate": "候補を追加",
+  "adding_to": "追加先",
+  "depth": "深度",
+
+  "alerts": {
+    "no_saved_session": "保存されたセッションが見つかりません",
+    "invalid_selection": "無効な選択です",
+    "session_load_failed": "セッションデータが読み込めません",
+    "load_error": "読み込み中にエラーが発生しました: ",
+    "pdf_export_failed": "PDF出力に失敗しました: "
+  },
+  
+  "candidates": {
+    "instruction_text": "以下の候補から、関連性の高いものを選択してください。",
+    "multiple_selection_hint": "複数選択可能です。選択後「次へ」をクリックすると、より深い原因が表示されます。",
+    "explore_next_causes": "次の原因を探る",
+    "complete_current_depth": "現在の深さで分析を完了",
+    "selection_count": "{{count}}個の原因を選択中",
+    "cause_candidate_aria": "原因候補: {{text}}"
+  },
+
+  "sidebar": {
+    "analysis_support": "分析サポート",
+    "countermeasures_tab": "対策",
+    "input_tab": "入力",
+    "help_tab": "ヘルプ",
+    "generating_countermeasures": "対策案を生成中...",
+    "please_wait": "しばらくお待ちください",
+    "select_node": "ノードを選択してください",
+    "will_show_countermeasures": "対策案を表示します",
+    "cause_candidate_input": "原因候補入力",
+    "preparing": "準備中...",
+    "can_add_cause_candidates": "原因候補を追加できます",
+    "usage_guide": "使い方ガイド",
+    "preparing_guide": "準備中...",
+    "usage_hints": "使い方のヒント",
+    "usage_hint_text": "ノードをクリックして詳細を確認し、対策案を生成できます。"
+  },
+
+  "toolbar": {
+    "undo": "元に戻す",
+    "redo": "やり直し",
+    "generating": "生成中...",
+    "generate_next_why": "次のWhyを生成",
+    "depth": "深度",
+    "refresh": "更新",
+    "saving": "保存中...",
+    "save": "保存",
+    "load": "読込",
+    "pdf_export": "PDF出力",
+    "mermaid_export": "Mermaid出力"
+  },
+
+  "selection": {
+    "please_select_candidates": "候補を選択してください",
+    "selected_count": "{{count}}個選択中",
+    "max_five_only": "（最大5個まで）"
+  },
+
+  "analysis_perspective": {
+    "title": "分析の視点（レベル{{level}}）",
+    "focus_point": "着目点: 問題はどの工程で発生していますか？",
+    "direct_cause": "直接的な原因（何が起きたか）",
+    "level_1": "直接的な原因（何が起きたか）",
+    "level_2": "方法・プロセスの問題（どのように起きたか）",
+    "level_3": "管理・システムの問題（なぜ防げなかったか）",
+    "level_4": "組織・文化の問題（なぜそうなったか）",
+    "level_5": "戦略・理念の問題（根本的な原因）",
+    "deep_cause": "深層の原因"
+  },
+
+  "ui": {
+    "candidates_will_appear": "候補が表示されます",
+    "select_node_to_expand": "ノードを選択して展開してください",
+    "add_selected_factors": "選択した要因を追加",
+    "depth": "深さ",
+    "terminal_nodes": "末端",
+    "focus_point_label": "着目点: ",
+    "complete_analysis": "分析を完了する",
+    "generate_all_countermeasures": "全末端ノードの対策を生成する",
+    "generating_all_countermeasures": "全末端ノード対策生成中...",
+    "regenerate_all_countermeasures": "全対策を再生成する",
+    "analysis_perspective_help": "分析視点ヘルプ",
+    "usage_guide": "使い方ガイド",
+    "perspective_view": "視点",
+    "guide_view": "ガイド",
+    "preparing_analysis_info": "分析情報を準備中...",
+    "analyzing_cause_path": "要因パスを解析中...",
+    "generating_countermeasures": "対策を生成中...",
+    "countermeasure_generation_complete": "対策生成完了!",
+    "structuring_countermeasure_data": "対策データを構造化中...",
+    "receiving_countermeasure_data": "対策データを受信中...",
+    "wait_moment": "画面の操作はしばらくお待ちください（通常1-3分程度）",
+    "generating_countermeasures_title": "対策生成中...",
+    "creating_countermeasure_packages": "全末端ノードの対策パッケージを作成しています。",
+    "preparing_parallel_generation": "並列対策生成の準備中...",
+    "processing_parallel_generation": "対策を並列生成中... (通常1-2分程度)",
+    "finalizing_countermeasures": "対策データを最終調整中...",
+    "progress_complete": "{{progress}}% 完了",
+    "do_not_operate_screen": "画面の操作はしばらくお待ちください（通常1-3分程度）",
+    "ai_generating_countermeasures": "AIが対策を生成しています... (通常1-3分程度)",
+    "start_new_analysis": "新しい分析を開始",
+    "undo_action": "元に戻す",
+    "redo_action": "やり直し",
+    "no_data": "データなし",
+    "unknown": "不明",
+    "select_session_to_load": "読み込むセッションを選択してください",
+    "enter_number": "番号を入力:",
+    "countermeasure_generation_failed": "対策パッケージの生成に失敗しました。",
+    "countermeasure_dialog_description": "原因分析結果に基づいて生成された対策パッケージです。",
+    "generating_countermeasures_dialog_title": "対策を生成中...",
+    "creating_optimal_countermeasure_package": "原因分析結果をもとに最適な対策パッケージを作成しています。",
+    "wait_moment_dialog": "しばらくお待ちください（通常1-3分程度）",
+    "regenerate_analysis": "分析を再生成",
+    "regenerate_confirm_title": "分析を再生成しますか？",
+    "regenerate_confirm_description": "現在の分析は保存され、保存済み分析から読み込めます。同じ問題で新しい分析を開始します。",
+    "layout_hierarchical": "階層表示に切り替え（親子関係が明確）",
+    "layout_centered": "中央揃えに切り替え（コンパクト表示）"
+  },
+
+  "analysis_flow": {
+    "new_analysis_confirm": "新しい分析を開始しますか？現在の進行状況は失われます。",
+    "node_count": "ノード",
+    "processing": "処理中...",
+    "processing_stage": {
+      "short_term": "短期対策を処理中",
+      "medium_term": "中期対策を処理中",
+      "long_term": "長期対策を処理中",
+      "preventive": "予防策を処理中",
+      "saving": "データを保存中..."
+    }
+  },
+
+  "perspectives": {
+    "manufacturing": {
+      "level_1": {
+        "question_1": "問題はどの工程で発生していますか？",
+        "question_2": "不具合の頻度と影響範囲は？",
+        "question_3": "品質基準からの逸脱はどの程度ですか？"
+      },
+      "level_2": {
+        "question_1": "作業手順に問題はありませんか？",
+        "question_2": "設備のメンテナンス状況は適切ですか？",
+        "question_3": "材料や部品の品質は安定していますか？"
+      }
+    }
+  }
+}

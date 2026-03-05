@@ -1,0 +1,241 @@
+{
+  "form": {
+    "title": "Start New Analysis",
+    "description": "Enter your industry and the problem you want to solve",
+    "industry_label": "Industry",
+    "industry_placeholder": "Select your industry",
+    "problem_label": "Problem to Solve",
+    "problem_placeholder": "Example: Product A defect rate increased by 2% compared to last month, leading to more customer complaints",
+    "problem_hint": "Please describe specifically in 10-200 characters",
+    "sample_problem": "Product A defect rate increased by 2% compared to last month, leading to more customer complaints. Quality control procedures have been reviewed but no improvement observed.",
+    "sample_button": "Try Sample Problem",
+    "sample_hint": "First-time users can try with a sample problem",
+    "start_button": "Start Analysis",
+    "iso_compliance": "",
+    "errors": {
+      "industry_required": "Please select an industry",
+      "problem_required": "Please enter a problem",
+      "problem_too_short": "Problem must be at least 10 characters",
+      "problem_too_long": "Problem must be within 200 characters"
+    }
+  },
+  "start_form": {
+    "title": "Start New Analysis",
+    "description": "Enter your industry and the problem you want to solve",
+    "industry_label": "Industry",
+    "industry_placeholder": "Select your industry",
+    "problem_label": "Problem to Solve",
+    "problem_placeholder": "Example: Product A defect rate increased by 2% compared to last month, leading to more customer complaints",
+    "problem_hint": "Please describe specifically in 10-200 characters",
+    "sample_problem": "Use Sample Problem",
+    "sample_hint": "First-time users can try with a sample problem",
+    "start_button": "Start Analysis",
+    "iso_compliance": ""
+  },
+  
+  "industries": {
+    "manufacturing": "Manufacturing",
+    "automotive": "Automotive",
+    "electronics": "Electronics",
+    "chemical": "Chemical",
+    "food": "Food Manufacturing",
+    "pharmaceutical": "Pharmaceutical",
+    "logistics": "Logistics & Warehouse",
+    "construction": "Construction",
+    "it": "IT & Software",
+    "other": "Other"
+  },
+  
+  "analysis_view": {
+    "generating": "Analyzing causes...",
+    "select_cause": "Select the most relevant cause",
+    "depth_label": "Analysis Depth",
+    "complete_analysis": "Complete Analysis at Current Depth",
+    "explore_next": "Explore Next Cause",
+    "min_depth_warning": "Minimum 2 levels of analysis required",
+    "max_depth_reached": "Maximum depth reached"
+  },
+  
+  "cause_categories": {
+    "human": "Human Factors",
+    "machine": "Equipment/Machine",
+    "method": "Method/Process",
+    "material": "Material/Parts",
+    "measurement": "Measurement/Inspection",
+    "environment": "Environment"
+  },
+  
+  "completion": {
+    "title": "Analysis Complete",
+    "root_cause": "Root Cause",
+    "action_plan": "Action Plan",
+    "generate_report": "Generate Report",
+    "new_analysis": "Start New Analysis"
+  },
+  
+  "warnings": {
+    "confidential_title": "Important: Confidential Information Notice",
+    "confidential_message": "This service sends analysis content to OpenAI's API. Do not enter trade secrets, personal information, or other confidential data.",
+    "data_submission_title": "Data Submission Confirmation",
+    "data_submission_message": "The following data will be sent to OpenAI API for AI analysis",
+    "understand_and_agree": "I understand and agree to the data submission"
+  },
+
+  "cause_candidates": "Cause Candidates",
+  "select_from_ai": "Select the most relevant causes from the AI-generated candidates",
+  "perspective_help": "Analysis Perspective Help",
+  "perspective_guide": "Analysis Perspective Guide",
+  "focus_areas": "Focus Areas",
+  "key_questions": "Key Questions",
+  "current_level": "Current Level",
+  "select_node_to_add": "Select a node to add manual candidate",
+  "add_manual_candidate": "Add Manual Candidate",
+  "enter_cause": "Enter cause description...",
+  "add_candidate": "Add Candidate",
+  "adding_to": "Adding to",
+  "depth": "Depth",
+
+  "alerts": {
+    "no_saved_session": "No saved session found",
+    "invalid_selection": "Invalid selection",
+    "session_load_failed": "Failed to load session data",
+    "load_error": "Error occurred during loading: ",
+    "pdf_export_failed": "PDF export failed: "
+  },
+  
+  "candidates": {
+    "instruction_text": "Please select the most relevant causes from the following candidates.",
+    "multiple_selection_hint": "You can select multiple causes. Click 'Next' to explore deeper causes.",
+    "explore_next_causes": "Explore Next Causes",
+    "complete_current_depth": "Complete Analysis at Current Depth",
+    "selection_count": "{{count}} causes selected",
+    "cause_candidate_aria": "Cause candidate: {{text}}"
+  },
+  
+  "sidebar": {
+    "analysis_support": "Analysis Support",
+    "countermeasures_tab": "Countermeasures",
+    "input_tab": "Input",
+    "help_tab": "Help",
+    "generating_countermeasures": "Generating countermeasures...",
+    "please_wait": "Please wait",
+    "select_node": "Please select a node",
+    "will_show_countermeasures": "Countermeasures will be displayed",
+    "cause_candidate_input": "Cause Candidate Input",
+    "preparing": "Preparing...",
+    "can_add_cause_candidates": "You can add cause candidates",
+    "usage_guide": "Usage Guide",
+    "preparing_guide": "Preparing...",
+    "usage_hints": "Usage Hints",
+    "usage_hint_text": "Click on nodes to view details and generate countermeasures."
+  },
+
+  "toolbar": {
+    "undo": "Undo",
+    "redo": "Redo",
+    "generating": "Generating...",
+    "generate_next_why": "Generate Next Why",
+    "depth": "Depth",
+    "refresh": "Refresh",
+    "saving": "Saving...",
+    "save": "Save",
+    "load": "Load",
+    "pdf_export": "PDF Export",
+    "mermaid_export": "Mermaid Export"
+  },
+
+  "selection": {
+    "please_select_candidates": "Please select candidates",
+    "selected_count": "{{count}} selected",
+    "max_five_only": "(Maximum 5)"
+  },
+
+  "analysis_perspective": {
+    "title": "Analysis Perspective (Level {{level}})",
+    "focus_point": "Focus Point: Which process is causing the problem?",
+    "direct_cause": "Direct Cause (What happened)",
+    "level_1": "Direct Cause (What happened)",
+    "level_2": "Method/Process Issues (How it happened)",
+    "level_3": "Management/System Issues (Why couldn't it be prevented)",
+    "level_4": "Organizational/Cultural Issues (Why did it happen this way)",
+    "level_5": "Strategic/Philosophy Issues (Root cause)",
+    "deep_cause": "Deep-level cause"
+  },
+
+  "ui": {
+    "candidates_will_appear": "Candidates will appear here",
+    "select_node_to_expand": "Select a node to expand it",
+    "add_selected_factors": "Add Selected Factors",
+    "depth": "Depth",
+    "terminal_nodes": "Terminal",
+    "focus_point_label": "Focus Point: ",
+    "complete_analysis": "Complete Analysis",
+    "generate_all_countermeasures": "Generate Countermeasures for All Terminal Nodes",
+    "generating_all_countermeasures": "Generating countermeasures for all terminal nodes...",
+    "regenerate_all_countermeasures": "Regenerate All Countermeasures",
+    "analysis_perspective_help": "Analysis Perspective Help",
+    "usage_guide": "Usage Guide",
+    "perspective_view": "Perspective",
+    "guide_view": "Guide",
+    "preparing_analysis_info": "Preparing analysis information...",
+    "analyzing_cause_path": "Analyzing cause path...",
+    "generating_countermeasures": "Generating countermeasures...",
+    "countermeasure_generation_complete": "Countermeasure generation complete!",
+    "structuring_countermeasure_data": "Structuring countermeasure data...",
+    "receiving_countermeasure_data": "Receiving countermeasure data...",
+    "wait_moment": "Please wait a moment (usually 1-3 minutes)",
+    "generating_countermeasures_title": "Generating Countermeasures...",
+    "creating_countermeasure_packages": "Creating countermeasure packages for all terminal nodes.",
+    "preparing_parallel_generation": "Preparing parallel countermeasure generation...",
+    "processing_parallel_generation": "Generating countermeasures in parallel... (usually 1-2 minutes)",
+    "finalizing_countermeasures": "Finalizing countermeasure data...",
+    "progress_complete": "{{progress}}% Complete",
+    "do_not_operate_screen": "Please do not operate the screen for a while (usually 1-3 minutes)",
+    "ai_generating_countermeasures": "AI is generating countermeasures... (usually 1-3 minutes)",
+    "start_new_analysis": "Start new analysis",
+    "undo_action": "Undo",
+    "redo_action": "Redo",
+    "no_data": "No data",
+    "unknown": "Unknown",
+    "select_session_to_load": "Select session to load",
+    "enter_number": "Enter number:",
+    "countermeasure_generation_failed": "Failed to generate countermeasure package.",
+    "countermeasure_dialog_description": "Countermeasure package generated based on cause analysis results.",
+    "generating_countermeasures_dialog_title": "Generating countermeasures...",
+    "creating_optimal_countermeasure_package": "Creating optimal countermeasure packages based on cause analysis results.",
+    "wait_moment_dialog": "Please wait a moment (usually 1-3 minutes)",
+    "regenerate_analysis": "Regenerate Analysis",
+    "regenerate_confirm_title": "Regenerate Analysis?",
+    "regenerate_confirm_description": "Current analysis will be saved and can be loaded from saved analyses. A new analysis will start with the same problem.",
+    "layout_hierarchical": "Switch to Hierarchical View (Clear parent-child relationships)",
+    "layout_centered": "Switch to Centered View (Compact display)"
+  },
+
+  "analysis_flow": {
+    "new_analysis_confirm": "Start a new analysis? Current progress will be lost.",
+    "node_count": "Nodes",
+    "processing": "Processing...",
+    "processing_stage": {
+      "short_term": "Processing short-term measures",
+      "medium_term": "Processing medium-term measures",
+      "long_term": "Processing long-term measures",
+      "preventive": "Processing preventive measures",
+      "saving": "Saving data..."
+    }
+  },
+
+  "perspectives": {
+    "manufacturing": {
+      "level_1": {
+        "question_1": "In which process is the problem occurring?",
+        "question_2": "What is the frequency and scope of the defects?",
+        "question_3": "How much does it deviate from quality standards?"
+      },
+      "level_2": {
+        "question_1": "Are there any issues with work procedures?",
+        "question_2": "Is equipment maintenance adequate?",
+        "question_3": "Is the quality of materials and parts stable?"
+      }
+    }
+  }
+}

@@ -1,0 +1,966 @@
+{
+  "app_name": "WhyTrace Connect",
+  "app_description": "AI支援なぜなぜ分析ツール",
+  "tagline": "問題の根本原因を効率的に特定",
+  
+  "privacy": {
+    "protection_enabled": "プライバシー保護有効",
+    "protection_disabled": "プライバシー保護無効",
+    "auto_mask_notice": "個人情報や機密情報は自動的にマスクされます。",
+    "protection_active": "個人情報は自動的にマスクされます",
+    "will_be_masked": "個人情報は自動的にマスクされます",
+    "consent": {
+      "important_warning": "重要な注意事項"
+    }
+  },
+  
+  "analysis": {
+    "select_node_to_add": "候補を追加するノードを選択してください",
+    "add_manual_candidate": "手動で候補を追加",
+    "enter_cause": "原因を入力してください",
+    "add_candidate": "候補を追加",
+    "adding_to": "追加先",
+    "depth": "深さ",
+    "ai_candidates": "AI候補",
+    "manual_input": "手動入力",
+    "cause_candidates": "要因候補",
+    "select_from_ai": "AIが生成した要因候補から選択してください（最大5個）",
+    "perspective_help": "階層別視点ガイド",
+    "perspective_guide": "階層別分析視点ガイド",
+    "focus_areas": "着目領域",
+    "key_questions": "重要な質問",
+    "current_level": "現在の階層"
+  },
+
+  "node": {
+    "edit": "編集",
+    "delete": "削除",
+    "terminal_designate": "末端指定",
+    "terminal_undesignate": "末端指定を解除",
+    "expanded": "展開済み",
+    "terminal": "末端",
+    "edited": "編集済み",
+    "children": "子",
+    "depth_limit": "深さ制限",
+    "branch_limit": "分岐上限",
+    "confirm_candidates": "候補を確認",
+    "add_factors": "要因追加",
+    "generating_factors": "要因作成中...",
+    "show_countermeasures": "対策を表示",
+    "generate_countermeasures": "対策生成",
+    "delete_confirm_title": "このノードを削除しますか？",
+    "delete_confirm_message": "子ノードも全て削除されます",
+    "save": "保存"
+  },
+
+  "session": {
+    "save": "保存",
+    "cancel": "キャンセル"
+  },
+  
+  "countermeasure": {
+    "package_title": "対策パッケージ",
+    "for_cause": "対象原因",
+    "dialog_title": "対策パッケージの詳細",
+    "overview": "概要",
+    "short_term": "短期対策",
+    "medium_term": "中期対策",
+    "long_term": "長期対策",
+    "monitoring": "モニタリング",
+    "summary": "対策サマリー",
+    "total_measures": "合計{{count}}個の対策",
+    "preventive": "予防策",
+    "preventive_measures": "予防策",
+    "prevent_recurrence": "再発防止のための恒久的対策",
+    "immediate_action": "即座に実施すべき対策",
+    "implement_within_week": "1週間以内に実施可能な対策です",
+    "no_preventive_data": "予防策データがありません",
+    "no_short_term_data": "短期対策データがありません",
+    "no_medium_term_data": "中期対策データがありません",
+    "no_long_term_data": "長期対策データがありません",
+    "systematic_improvement": "体系的な改善",
+    "implement_1_3_months": "1〜3ヶ月で実施する中期的な改善策です",
+    "fundamental_solution": "根本的な解決",
+    "implement_over_3_months": "3ヶ月以上かけて実施する抜本的対策です",
+    "monitoring_plan": "モニタリング計画",
+    "continuous_monitoring": "継続的な監視と改善サイクル",
+    "frequency": "頻度",
+    "review_cycle": "レビューサイクル",
+    "monitoring_metrics": "監視指標",
+    "alert_thresholds": "アラート閾値",
+    "priority_distribution": "優先度分布"
+  },
+  
+  "category": {
+    "human": "人的要因",
+    "technical": "技術的要因",
+    "process": "プロセス要因",
+    "environment": "環境要因",
+    "culture": "文化・組織要因",
+    "uncategorized": "未分類"
+  },
+  
+  "priority": {
+    "high": "高",
+    "medium": "中",
+    "low": "低"
+  },
+  
+  "frequency": {
+    "daily": "毎日",
+    "weekly": "毎週",
+    "monthly": "毎月"
+  },
+  
+  "days": "日",
+  "resources": "リソース",
+  
+  "monitoring_plan": "モニタリング計画",
+  "continuous_monitoring": "継続的な監視と改善サイクル",
+  "frequency": "頻度",
+  "frequency.daily": "毎日",
+  "frequency.weekly": "毎週", 
+  "frequency.monthly": "毎月",
+  "review_cycle": "レビューサイクル",
+  "monitoring_metrics": "監視指標",
+  "no_monitoring_metrics": "監視指標がありません",
+  "alert_thresholds": "アラート閾値",
+  "no_threshold_data": "閾値データがありません",
+  
+  "nav": {
+    "home": "ホーム",
+    "analysis": "分析",
+    "settings": "設定",
+    "subscription": "プラン",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約"
+  },
+  
+  "actions": {
+    "start": "開始",
+    "continue": "続ける",
+    "complete": "完了",
+    "cancel": "キャンセル",
+    "save": "保存",
+    "delete": "削除",
+    "back": "戻る",
+    "next": "次へ",
+    "close": "閉じる",
+    "confirm": "確認",
+    "retry": "再試行"
+  },
+  
+  "common": {
+    "loading": "読み込み中...",
+    "error": "エラー",
+    "success": "成功",
+    "warning": "警告",
+    "info": "情報",
+    "required": "必須",
+    "optional": "任意"
+  },
+
+  "error": {
+    "unexpected_error": "予期しないエラーが発生しました",
+    "error_occurred": "申し訳ありませんが、アプリケーションでエラーが発生しました。",
+    "try_refresh_or_home": "ページを更新するか、ホームに戻ってお試しください。",
+    "error_details": "エラー詳細:",
+    "stack_trace": "スタックトレース",
+    "retry": "再試行",
+    "go_home": "ホームに戻る",
+    "contact_if_persists": "問題が続く場合は、お問い合わせください。",
+    "analysis_error": "分析処理でエラーが発生",
+    "analysis_problem": "分析の処理中に問題が発生しました。",
+    "reload_page": "ページを再読み込み",
+    "depth_limit_reached": "これ以上は展開できません（深さ制限）",
+    "terminal_node_error": "このノードは末端指定されています",
+    "generation_failed": "候補生成に失敗しました",
+    "unknown_error": "不明なエラー",
+    "select_active_node": "アクティブなノードを選択してください",
+    "node_limit_reached": "ノード数の上限に達しました（最大40個）。現在: {{current}}個",
+    "child_limit_reached": "このノードは子の上限です（最大5個）",
+    "candidate_parent_mismatch": "候補の親ノードが一致しません",
+    "expandable_nodes_none": "展開可能なノードがありません",
+    "auto_generation_error": "自動生成エラー",
+    "session_save_failed": "セッションの保存に失敗しました",
+    "session_not_found": "セッションが見つかりません",
+    "load_error": "読み込みエラー",
+    "print_window_blocked": "印刷ウィンドウを開くことができません。ポップアップブロッカーを確認してください。"
+  },
+
+  "save_complete_message": "ローカル保存完了！セッションID: {{sessionId}}",
+  
+  "languages": {
+    "ja": "日本語",
+    "en": "English",
+    "zh": "中文"
+  },
+  
+  "footer": {
+    "copyright": "© 2025 Quick 5-Why AI株式会社. All rights reserved.",
+    "support": "サポート",
+    "contact": "お問い合わせ",
+    "commercialTransactions": "特定商取引法に基づく表記"
+  },
+
+  "industries": {
+    "manufacturing": "製造業",
+    "service": "サービス業",
+    "healthcare": "医療・介護",
+    "finance": "金融・保険",  
+    "education": "教育",
+    "retail": "小売業",
+    "transportation": "運輸・物流",
+    "construction": "建設業",
+    "energy": "エネルギー", 
+    "agriculture": "農業・林業・漁業",
+    "government": "官公庁",
+    "nonprofit": "非営利団体",
+    "consulting": "コンサルティング",
+    "technology": "IT・技術",
+    "real_estate": "不動産",
+    "media": "メディア・広告",
+    "hospitality": "宿泊・飲食",
+    "automotive": "自動車",
+    "aerospace": "航空宇宙",
+    "pharmaceuticals": "医薬品",
+    "food_beverage": "食品・飲料",
+    "textiles": "繊維・アパレル",
+    "chemicals": "化学",
+    "electronics": "電子機器",
+    "mining": "鉱業",
+    "other": "その他"
+  },
+
+  "usage": {
+    "usage_statistics_dev": "使用量統計（開発者向け）",
+    "price_tier": "価格ティア",
+    "founder_member": "創業メンバー",
+    "early_adopter": "アーリーアダプター",
+    "standard": "スタンダード",
+    "price_protection": "価格保護",
+    "month": "月",
+    "monthly_analyses": "月間分析回数",
+    "analyses_this_month": "今月の分析実行回数",
+    "token_usage": "トークン使用量",
+    "openai_api_tokens": "OpenAI API トークン",
+    "estimated_api_cost": "推定APIコスト",
+    "gpt_usage_fee": "GPT-3.5-turbo使用料",
+    "cost_efficiency_analysis": "コスト効率分析",
+    "profitability_at_current_price": "現在の価格設定における収益性",
+    "api_cost": "APIコスト",
+    "profit_margin": "粗利益率",
+    "analysis_metrics": "分析メトリクス",
+    "monthly_usage": "今月の利用状況",
+    "total_analyses": "総分析回数",
+    "total_tokens": "総トークン消費",
+    "cost_efficiency": "コスト効率性"
+  },
+  
+  "tutorial": {
+    "guide_title": "使い方ガイド - 問題発生から対策完了まで",
+    "guide_description": "問題の入力から対策の完了まで、ボタンの操作手順を詳しく説明します",
+    "welcome_title": "WhyTrace Connectへようこそ！",
+    "welcome_description": "画面のどこを操作すれば何ができるか、5つのステップで分かりやすく説明します。初めての方でも迷わず対策まで完了できます。",
+    "step_1_title": "①問題の入力 - 「業種選択」と「問題入力」",
+    "step_1_description": "【操作方法】左上の「業種」ドロップダウンで業種を選び、下の大きなテキストボックスに発生している問題を入力します。入力後「分析開始」ボタンを押してください。具体的な数値や状況を書くとAIがより正確に分析します。",
+    "step_2_title": "②AI候補の選択 - 「チェックボックス」で原因候補を選ぶ",
+    "step_2_description": "【操作方法】AIが提案する原因候補が表示されたら、関係ありそうなものにチェック✓を入れます（最大12個）。選択したら画面下の「選択した候補で進む」ボタンを押します。気に入らない候補は「手動で追加」ボタンから自分で追加できます。",
+    "step_3_title": "③さらに深く分析 - 「ノードをクリック」して掘り下げ",
+    "step_3_description": "【操作方法】表示された原因の丸い図形（ノード）をクリックすると、その原因をさらに詳しく分析できます。「なぜその原因が起きるのか？」を繰り返して、本当の根本原因を見つけていきます。十分深掘りできたら次のステップへ。",
+    "step_4_title": "④対策の生成 - 「対策生成」ボタンで解決策を作成",
+    "step_4_description": "【操作方法】根本原因が見つかったら、画面右上の「対策パッケージ生成」ボタンを押します。AIが短期（すぐできる）・中期（1-3ヶ月）・長期（3ヶ月以上）の対策を自動で提案してくれます。対策の詳細は各項目をクリックして確認できます。",
+    "step_5_title": "⑤結果の保存 - 「PDF出力」ボタンでレポート作成",
+    "step_5_description": "【操作方法】分析と対策が完了したら、画面右上の「PDF出力」ボタンを押してください。分析の図と対策をまとめたレポートがダウンロードされます。このレポートは会議や報告書に使用できます。",
+    "skip_tutorial": "このガイドをスキップ",
+    "start_tutorial": "操作ガイドを見る",
+    "next_step": "次の操作へ",
+    "previous_step": "前の操作へ",
+    "finish_tutorial": "ガイド完了！分析を始める",
+    "help_button": "操作ガイド",
+    "sample_problems": {
+      "manufacturing": "製造ライン3番の半導体チップ検査工程で不良品検出率が従来の1.2%から3.8%に急増し、最終検査での再検査コストが月間800万円増加している問題",
+      "service": "カスタマーサポートセンターでの電話応答時間が従来の平均28秒から67秒に悪化し、顧客満足度調査で応答品質評価が4.2から3.1に低下している状況",
+      "healthcare": "入院患者の与薬ミス発生率が月間0.3件から1.2件に増加し、インシデント報告書の作成時間が看護師1人当たり週15分から45分に増大している問題",
+      "retail": "店舗レジでの会計処理時間が1件平均90秒から180秒に延長し、ピーク時間帯の待ち行列が12人から28人まで増加して売上機会損失が発生している状況",
+      "transportation": "配送トラックの燃料消費量が1km当たり8.5リットルから12.3リットルに悪化し、月間配送コストが320万円から510万円に増加している運行効率低下の問題",
+      "construction": "建設現場での安全管理体制において軽微事故発生件数が月2件から月8件に増加し、作業中断時間が累計40時間から160時間に拡大している労働安全上の課題",
+      "it": "Webサービスの応答時間が平均1.2秒から4.8秒に悪化し、システムダウンタイムが月間0.5時間から3.2時間に増加してユーザー離脱率が15%上昇している技術的問題"
+    },
+    "tips": {
+      "tip_1": "【コツ】問題は「○○が□□から△△に悪化した」のように、具体的な数値や変化を含めて書くと、AIがより的確な原因を提案します",
+      "tip_2": "【コツ】各階層では「人・設備・方法・環境」の4つの視点で原因を考えると漏れが少なくなります",
+      "tip_3": "【コツ】AIの候補に現場で気づいた要因があれば「手動で追加」ボタンから追加しましょう。現場の知見が分析の質を高めます"
+    },
+    "start_with_sample": "このサンプルで開始",
+    "onboarding": {
+      "step1": {
+        "title": "AIが自動で分析します",
+        "badge": "完全自動",
+        "description": "問題を入力するだけで、AIが5階層の原因分析と対策を自動生成。手間のかかる分析作業から解放されます。",
+        "feature1": "ワンクリックで完全自動分析",
+        "feature2": "5階層の深い原因追究",
+        "feature3": "対策パッケージも自動生成"
+      },
+      "step2": {
+        "title": "サンプルで体験してみよう",
+        "badge": "体験デモ",
+        "description": "実際の製造業の問題でAI自動分析を体験できます。どのように分析が進むか確認してみましょう。",
+        "sample_title": "製造業サンプル問題",
+        "try_button": "このサンプルで自動分析を開始"
+      },
+      "step3": {
+        "title": "準備完了です！",
+        "badge": "スタート",
+        "description": "あなたの問題を入力して、AI自動分析を始めましょう。結果はPDFでエクスポートできます。",
+        "feature1": "業種を選択して問題を入力",
+        "feature2": "AIが自動で原因と対策を生成",
+        "feature3": "分析結果をPDFでダウンロード"
+      },
+      "start_button": "分析を始める"
+    }
+  },
+  
+  "app_title": "WhyTrace Connect",
+  "app_subtitle": "AI支援なぜなぜ分析ツール",
+  
+  "home": {
+    "mainValue": {
+      "title": "業界初！根拠ページ付き5-Why分析",
+      "subtitle": "AI駆動知識ベース分析",
+      "description": "あなたの技術文書を参照して、具体的な根拠とページ番号を明示した5-Why分析を提供。ISO 9001監査や社内承認に必要な証跡性を確保します。"
+    },
+    "badges": {
+      "aiPowered": "AI搭載",
+      "evidenceBased": "根拠ページ付き",
+      "iso9001": "ISO 9001対応"
+    },
+    "features": {
+      "evidenceBased": {
+        "title": "根拠ページを明示",
+        "description": "取扱説明書、保守マニュアル、故障履歴などを参照し、具体的なページ番号と引用を提示します。",
+        "badge": "新機能"
+      },
+      "privacy": {
+        "title": "完全プライバシー保護",
+        "description": "アップロードされた文書は分析後に自動削除。データは一切保存されません。"
+      },
+      "manufacturing": {
+        "title": "製造業特化",
+        "description": "ISO 9001、IATF 16949などの品質管理基準に準拠した分析フレームワークを提供。"
+      },
+      "affordable": {
+        "title": "圧倒的な価格優位性",
+        "description": "競合製品の1/10以下の価格で、エンタープライズ級の機能を実現。"
+      }
+    },
+    "comparison": {
+      "title": "競合製品との比較",
+      "product": "製品",
+      "price": "価格",
+      "evidence": "根拠提示",
+      "ai": "AI分析",
+      "note": "※ 価格は各社公式サイトの2025年7月時点の情報に基づく"
+    }
+  },
+
+  "landing": {
+    "hero": {
+      "badge": "思考を構造化するAIツール",
+      "title": "なぜ？を5回で、本当の答えへ。",
+      "app_name": "WhyTrace Connect",
+      "description_1": "ChatGPTは「答え」を提供。WhyTraceは「考え方」を導きます。",
+      "description_2": "あらゆる問題を5階層で構造化し、根本原因と解決策を発見。",
+      "start_free": "無料で始める",
+      "learn_more": "詳細を見る"
+    },
+    "stats": {
+      "time": "5分",
+      "time_desc": "で根本原因特定",
+      "free": "2ヶ月",
+      "free_desc": "完全無料",
+      "secure": "安全",
+      "secure_desc": "プライバシー保護",
+      "multilang": "多言語",
+      "multilang_desc": "日英対応"
+    },
+    "features": {
+      "title": "思考を導くAI、答えを押し付けないAI",
+      "subtitle": "ChatGPTとは違う。あなた自身の思考プロセスを構造化し、本質的な理解へ導きます",
+      "ai_analysis": {
+        "title": "思考の構造化ガイド",
+        "description": "AIが質問を投げかけ、あなたの思考を5段階で整理。表面的な理解から本質的な理解へ。"
+      },
+      "privacy_protection": {
+        "title": "プライバシー保護機能",
+        "description": "個人情報や機密情報を自動検出してマスキング。安心して実際の事例を分析できます。※100%の検出を保証するものではありません。"
+      },
+      "manual_addition": {
+        "title": "手動候補追加対応",
+        "description": "AIが見逃した観点や現場の知見を手動で追加可能。人とAIの協働で分析精度が向上します。"
+      },
+      "hierarchical_perspective": {
+        "title": "階層別視点テンプレート",
+        "description": "分析の深さに応じた適切な質問と視点を提供。より体系的で漏れのない分析を実現します。"
+      },
+      "countermeasure_package": {
+        "title": "包括的な対策パッケージ",
+        "description": "短期・中期・長期の対策と予防策を自動生成。モニタリング計画まで含む実践的な提案です。"
+      },
+      "time_saving": {
+        "title": "分析時間を大幅短縮",
+        "description": "従来の5Why分析を数分で完了。チーム会議の時間を削減し、解決策の実施に注力できます。"
+      }
+    },
+    "use_cases": {
+      "title": "あらゆる「なぜ？」に対応",
+      "subtitle": "個人の悩みからビジネス課題まで、構造化された思考でクリアな解決策を",
+      "list": [
+        "キャリアの悩み",
+        "人間関係の課題",
+        "習慣改善",
+        "売上低迷の原因",
+        "従業員の離職",
+        "品質不良の分析",
+        "学習効率の向上"
+      ]
+    },
+    "pricing": {
+      "title": "スタンダードプラン限定！2ヶ月間無料",
+      "subtitle": "2025年3月末まで全機能を無料でご利用いただけます。クレジットカード登録不要。",
+      "free_plan": "無料プラン",
+      "standard_plan": "スタンダード",
+      "professional_plan": "プロフェッショナル",
+      "period_free": "期間限定無料",
+      "period_month": "/月",
+      "free_description": "個人利用におすすめ",
+      "standard_description": "2025年3月末まで無料！すべてのユーザーにおすすめ",
+      "professional_description": "2025年後半リリース予定",
+      "start_free": "無料で始める",
+      "start_now": "今すぐ無料で始める",
+      "notify_release": "リリース通知を受け取る",
+      "recommended": "おすすめ",
+      "note_free": "※機能制限あり",
+      "note_standard": "※2025年4月から月額¥980（年払い¥8,800）",
+      "note_professional": "※開発中のため機能は変更される可能性があります",
+      "bottom_note_1": "2025年3月末まで全機能を無料でお試しいただけます",
+      "bottom_note_2": "• アカウント登録不要 • クレジットカード不要 • 使用回数制限なし",
+      "view_detailed_pricing": "詳細な料金プランを見る",
+      "features": {
+        "free": [
+          "月3回まで分析",
+          "基本的ななぜなぜ分析",
+          "3階層まで分析可能",
+          "AI原因候補生成",
+          "対策提案なし",
+          "多言語対応（日/英/中）",
+          "超過利用不可"
+        ],
+        "standard": [
+          "期間中回数無制限",
+          "すべての機能が使える",
+          "品質改善・安全対策対応",
+          "画像エクスポート対応",
+          "プライバシー保護機能",
+          "多言語対応（日/英/中）",
+          "メールサポート",
+          "高品質な分析結果"
+        ],
+        "professional": [
+          "スタンダード機能すべて",
+          "PDF/Excelエクスポート",
+          "チーム利用機能",
+          "利用統計ダッシュボード",
+          "API提供",
+          "優先サポート",
+          "カスタム機能",
+          "導入コンサルティング"
+        ]
+      }
+    },
+    "cta": {
+      "title": "思考も解決策も、WhyTrace Connectから。",
+      "subtitle": "「なんとなく」を「明確に」変える。構造化された思考で、本当の答えを見つけよう",
+      "button": "無料で思考を整理する"
+    },
+    "nav": {
+      "how_to_use": "使い方"
+    },
+    "footer": {
+      "tagline": "思考を構造化するAIツール",
+      "product": "製品",
+      "features": "機能",
+      "pricing": "料金",
+      "use_cases": "活用事例",
+      "support": "サポート",
+      "user_manual": "ユーザーマニュアル",
+      "privacy_policy": "プライバシーポリシー",
+      "developer_info": "開発者情報",
+      "terms": "利用規約",
+      "copyright": "© 2024 WhyTrace Connect. All rights reserved."
+    }
+  },
+  
+  "trial": {
+    "select_plan": "お試しプランを選択してください",
+    "select_plan_description": "Quick 5-Why AIをご利用いただくためのプランをお選びください",
+    "recommended": "おすすめ",
+    "available_features": "利用できる機能",
+    "limitations": "制限事項",
+    "free": "無料",
+    "free_7days": "7日間無料",
+    "note_after_trial": "※トライアル後は月額9,800円",
+    "processing": "処理中...",
+    "start_free": "無料で開始",
+    "start_7day_trial": "7日間トライアル開始",
+    "note_auto_billing": "• 有料トライアルは7日後に自動的に月額プランに移行します",
+    "note_cancel_anytime": "• いつでもキャンセル可能です",
+    "note_secure_payment": "• セキュアな決済処理により個人情報を保護します",
+    "trial_remaining": "無料トライアルは残り{{days}}日で終了します",
+    "trial_ended": "無料トライアルが終了しました",
+    "free_version": "無料版",
+    "upgrade": "アップグレード",
+    "upgrade_to_paid": "有料プランにアップグレード",
+    "feature_requires_paid_plan": "この機能を利用するには有料プランが必要です。",
+    "paid_plan_benefits": "有料プランの特典",
+    "unlimited_session_save": "無制限セッション保存",
+    "json_pdf_export": "JSON/PDF一括エクスポート",
+    "session_sharing": "セッション共有機能",
+    "auto_save": "自動保存機能",
+    "upgrade_now": "今すぐアップグレード"
+  },
+  
+  "session": {
+    "save": "保存",
+    "load": "読み込み",
+    "saved_count": "保存済み: {{count}}件 / {{max}}",
+    "free_limit": "（無料版制限）",
+    "free_save_limit": "無料版では5件まで保存可能です。制限を解除するには有料プランにアップグレードしてください。",
+    "monthly_fee": "月額料金",
+    "load_error": "データ読み込みエラー",
+    "session_loaded": "セッションを読み込みました: {{id}}",
+    "save_current": "現在のセッションを保存",
+    "max_depth": "最大深さ",
+    "created": "作成",
+    "updated": "更新",
+    "no_saved_sessions": "保存されたセッションはありません"
+  },
+  
+  "analysis_flow": {
+    "new_analysis_confirm": "現在の分析を終了して新しい分析を開始しますか？\\n※現在の内容は保存されません。",
+    "node_count": "ノード数",
+    "perspective_guide": "視点ガイド",
+    "processing": "処理中...",
+    "processing_stage": {
+      "short_term": "短期対策を処理中...",
+      "medium_term": "中期対策を処理中...",
+      "long_term": "長期対策を処理中...",
+      "preventive": "予防策を処理中...",
+      "saving": "対策データを保存中..."
+    }
+  },
+  
+  "subscription": {
+    "unlimited_analysis": "無制限の分析回数",
+    "persistent_history": "分析履歴の永続保存",
+    "pdf_excel_export": "PDF/Excelエクスポート",
+    "priority_support": "優先サポート"
+  },
+  
+  "debug": {
+    "file_import": "ファイル読み込み",
+    "export": "エクスポート",
+    "file_read_error": "ファイルの読み込みに失敗しました",
+    "clear_history_confirm": "デバッグ履歴をすべて削除しますか？",
+    "tool_title": "対策生成デバッグツール",
+    "tool_description": "対策パッケージの生成過程を分析・デバッグできます",
+    "refresh_history": "履歴更新",
+    "clear_history": "履歴クリア",
+    "history_title": "デバッグ履歴",
+    "history_description": "最近生成された対策パッケージのデバッグデータ",
+    "no_debug_data": "デバッグデータがありません",
+    "analysis_results": "分析結果",
+    "analysis_description": "選択されたデータの問題点と改善提案",
+    "select_debug_data": "デバッグデータを選択してください",
+    "analyzing": "分析中...",
+    "summary": "概要",
+    "issues": "問題点",
+    "suggestions": "改善提案",
+    "detailed_data": "詳細データ",
+    "detailed_data_description": "AIからの生データと処理後データの比較",
+    "basic_info": "基本情報",
+    "node": "ノード",
+    "category": "カテゴリ",
+    "depth": "深さ",
+    "generated_at": "生成時刻",
+    "validation_results": "検証結果",
+    "data_details": "データ詳細",
+    "ai_raw_data": "AIからの生データ",
+    "processed_data": "処理後データ"
+  },
+  
+  "privacy_consent": {
+    "important_notice": "機密情報、個人情報、企業秘密などは含めないでください。送信されたデータは第三者のサーバーで処理されます。"
+  },
+
+  "pricing": {
+    "title": "料金プラン",
+    "subtitle": "あなたに最適なプランをお選びください。全プラン2026年1月末まで無料でご利用いただけます。",
+    "select_region": "地域を選択",
+    "period": "月",
+    "free_now": "無料",
+    "recommended": "おすすめ",
+    "campaign": {
+      "badge": "期間限定キャンペーン",
+      "title": "🔥 2026年1月末まで全プラン無料！",
+      "description": "クレジットカード登録不要で、すべての機能をお試しいただけます。"
+    },
+    "plans": {
+      "free": {
+        "name": "無料プラン",
+        "description": "個人利用におすすめ",
+        "button": "無料で始める",
+        "features": [
+          "月3回まで分析",
+          "基本的ななぜなぜ分析",
+          "3階層まで分析可能",
+          "AI原因候補生成",
+          "対策提案なし",
+          "多言語対応（日/英/中）",
+          "広告表示あり",
+          "超過利用不可"
+        ]
+      },
+      "standard": {
+        "name": "スタンダード",
+        "description": "すべてのユーザーにおすすめ",
+        "button": "今すぐ始める",
+        "features": [
+          "期間中回数無制限",
+          "すべての機能が使える",
+          "品質改善・安全対策対応",
+          "画像エクスポート対応",
+          "プライバシー保護機能",
+          "多言語対応（日/英/中）",
+          "メールサポート",
+          "クレジットカード登録不要"
+        ]
+      },
+      "professional": {
+        "name": "プロフェッショナル",
+        "description": "企業・チーム利用におすすめ",
+        "button": "プロフェッショナルで始める",
+        "features": [
+          "スタンダード機能すべて",
+          "PDF/Excelエクスポート",
+          "チーム利用機能",
+          "利用統計ダッシュボード",
+          "API提供",
+          "優先サポート",
+          "カスタム機能",
+          "導入コンサルティング"
+        ]
+      }
+    },
+    "faq": {
+      "title": "よくある質問",
+      "q1": "無料期間はいつまでですか？",
+      "a1": "2026年1月31日まで、すべてのプランを無料でご利用いただけます。",
+      "q2": "クレジットカードの登録は必要ですか？",
+      "a2": "無料期間中はクレジットカード登録は不要です。",
+      "q3": "無料期間終了後はどうなりますか？",
+      "a3": "2026年2月1日以降は各プランの正規料金が適用されます。",
+      "q4": "プランはいつでも変更できますか？",
+      "a4": "はい、いつでもプランの変更が可能です。"
+    }
+  },
+
+  "common": {
+    "loading": "読み込み中...",
+    "error": "エラー",
+    "success": "成功",
+    "warning": "警告",
+    "info": "情報",
+    "required": "必須",
+    "optional": "任意",
+    "back_to_home": "ホームに戻る",
+    "processing": "処理中..."
+  },
+
+  "pdf_report": {
+    "title": "5Why分析レポート",
+    "industry": "業種",
+    "created_date": "作成日",
+    "completion_depth": "完了深さ",
+    "analysis_target_problem": "分析対象問題",
+    "identified_root_causes": "特定された根本原因",
+    "countermeasures_list": "対策一覧",
+    "terminal_cause": "末端原因",
+    "depth_level": "深さレベル",
+    "measure_type": "対策種別",
+    "item": "項目",
+    "selection_reason": "選定理由",
+    "expected_effect": "予想効果",
+    "effectiveness_indicator": "効果測定指標",
+    "priority_days": "優先度・日数",
+    "preventive_measures": "予防策",
+    "short_term_measures": "短期対策<br/>(1-3ヶ月)",
+    "medium_term_measures": "中期対策<br/>(3-12ヶ月)",
+    "long_term_measures": "長期対策<br/>(1年以上)",
+    "days_unit": "日",
+    "generated_at": "生成日時",
+    "iso_compliance": ""
+  },
+
+  "howto": {
+    "badge": "使い方ガイド",
+    "title": "WhyTrace Connectの使い方",
+    "subtitle": "AI支援なぜなぜ分析で問題の根本原因を効率的に特定",
+    "benefits": {
+      "title": "提供される機能と効果",
+      "subtitle": "従来の分析手法を革新的に改善し、短時間で確実な成果を実現",
+      "time_saving": {
+        "title": "分析時間の大幅短縮",
+        "description": "通常2-3時間かかる5Why分析を5-10分で完了。会議時間を80%削減し、実行に集中できます。"
+      },
+      "ai_analysis": {
+        "title": "最新AI技術による分析支援",
+        "description": "ChatGPTベースの高度な分析エンジンが、業界別の知見を活用して最適な原因候補を提案します。"
+      },
+      "privacy": {
+        "title": "プライバシー保護機能",
+        "description": "入力データは可能な限りマスキング処理され、分析後は削除されます。機密情報の保護に配慮した設計です。"
+      },
+      "structured": {
+        "title": "構造化された分析フレームワーク",
+        "description": "5階層の体系的な分析により、表面的な対処療法ではなく根本原因への対策を確実に導きます。"
+      },
+      "collaborative": {
+        "title": "チーム協働の促進",
+        "description": "視覚的な分析ツリーにより、チーム全員が同じ理解を共有。建設的な議論と合意形成を支援します。"
+      },
+      "export": {
+        "title": "プロフェッショナルな報告書",
+        "description": "分析結果を即座にPDF化。経営層への報告や監査対応に使えるプロ品質のドキュメントを自動生成。"
+      }
+    },
+    "steps": {
+      "title": "6つのステップで完了",
+      "subtitle": "直感的な操作で、誰でも簡単に本格的な原因分析が可能",
+      "step1": {
+        "title": "問題の定義",
+        "description": "業種を選択し、発生している問題を具体的に記述します。数値や期間を含めるとより精度が向上します。"
+      },
+      "step2": {
+        "title": "AI候補の生成",
+        "description": "AIが業界知識と過去の事例から、可能性の高い原因候補を自動生成。独自の視点も追加可能です。"
+      },
+      "step3": {
+        "title": "原因の選択と深掘り",
+        "description": "提案された候補から関連性の高いものを選択。各原因をクリックしてさらに深い階層へ分析を進めます。"
+      },
+      "step4": {
+        "title": "階層的な分析",
+        "description": "「なぜ？」を5回繰り返し、根本原因まで到達。各階層で人・設備・方法・環境の視点で漏れなく分析。"
+      },
+      "step5": {
+        "title": "対策パッケージの生成",
+        "description": "特定された根本原因に対して、短期・中期・長期の対策を自動生成。実行可能で効果的な解決策を提案。"
+      },
+      "step6": {
+        "title": "レポート出力",
+        "description": "分析結果と対策をプロフェッショナルなPDFレポートとして出力。社内共有や報告書作成に活用できます。"
+      }
+    },
+    "scenarios": {
+      "title": "活用シーン",
+      "subtitle": "あらゆる業界・部門の問題解決に対応",
+      "quality": {
+        "title": "品質改善",
+        "description": "製造不良、クレーム対応、サービス品質低下など、品質に関するあらゆる問題の根本原因を特定。"
+      },
+      "project": {
+        "title": "プロジェクト管理",
+        "description": "納期遅延、コスト超過、スコープ変更など、プロジェクトの問題を体系的に分析し対策を立案。"
+      },
+      "customer": {
+        "title": "顧客満足度向上",
+        "description": "顧客離反、満足度低下、クレーム増加など、顧客関連の課題を深掘りし、本質的な改善策を導出。"
+      }
+    },
+    "cta": {
+      "title": "今すぐ分析を開始",
+      "subtitle": "無料で全機能をお試しいただけます",
+      "start_button": "分析を開始する",
+      "manual_button": "詳細マニュアルを見る"
+    }
+  },
+
+  "auth": {
+    "login": {
+      "title": "ログイン",
+      "subtitle": "アカウントにログイン",
+      "description": "アカウントにログインして分析を開始",
+      "magic_link_description": "メールアドレスを入力すると、ログインリンクが届きます",
+      "home_button": "ホームに戻る",
+      "email_label": "メールアドレス",
+      "email_placeholder": "user@example.com",
+      "password_label": "パスワード",
+      "password_placeholder": "パスワードを入力",
+      "forgot_password": "パスワードを忘れた場合",
+      "google_login": "Googleでログイン",
+      "google_login_loading": "Googleでログイン中...",
+      "email_login": "メールでログイン",
+      "login_loading": "ログイン中...",
+      "login_success": "ログインに成功しました！リダイレクト中...",
+      "demo_login": "デモアカウントでログイン",
+      "no_account": "アカウントをお持ちでない場合",
+      "signup_link": "新規登録",
+      "magic_link_sent_title": "ログインリンクを送信しました！",
+      "magic_link_sent_message": "{{email}} にログインリンクを送信しました。メールを確認してリンクをクリックしてください。",
+      "magic_link_check_inbox": "受信トレイを確認してください",
+      "magic_link_spam_note": "メールが届かない場合は、迷惑メールフォルダもご確認ください。",
+      "try_different_email": "別のメールアドレスで試す",
+      "magic_link_info": "パスワード不要！メールに届くリンクをクリックするだけでログインできます。",
+      "sending_magic_link": "ログインリンクを送信中...",
+      "send_magic_link": "ログインリンクを送信",
+      "validation": {
+        "email_required": "メールアドレスを入力してください",
+        "email_invalid": "有効なメールアドレスを入力してください",
+        "password_required": "パスワードを入力してください"
+      },
+      "errors": {
+        "login_failed": "ログインに失敗しました。メールアドレスとパスワードを確認してください。",
+        "google_login_failed": "Googleログインに失敗しました。",
+        "magic_link_failed": "ログインリンクの送信に失敗しました。もう一度お試しください。"
+      }
+    },
+    "signup": {
+      "title": "アカウント作成",
+      "subtitle": "アカウントを作成して分析を開始",
+      "description": "無料で今すぐ始めましょう",
+      "magic_link_description": "メールアドレスを入力すると、登録リンクが届きます",
+      "name_label": "お名前",
+      "name_placeholder": "山田太郎",
+      "email_label": "メールアドレス",
+      "email_placeholder": "user@example.com",
+      "password_label": "パスワード",
+      "password_placeholder": "8文字以上",
+      "confirm_password_label": "パスワード確認",
+      "confirm_password_placeholder": "パスワードを再入力",
+      "google_signup": "Googleでサインアップ",
+      "google_signup_loading": "Googleでサインアップ中...",
+      "divider": "または",
+      "email_signup": "メールでアカウント作成",
+      "signup_loading": "アカウント作成中...",
+      "privacy_notice": "アカウント作成により、",
+      "terms_link": "利用規約",
+      "privacy_link": "プライバシーポリシー",
+      "privacy_agreement": "に同意したものとみなします。",
+      "success_title": "アカウント作成が完了しました！",
+      "success_message": "登録いただいたメールアドレス（{email}）に確認メールを送信しました。メール内のリンクをクリックしてアカウントを有効化してください。",
+      "magic_link_sent_title": "登録リンクを送信しました！",
+      "magic_link_sent_message": "{{email}} に登録リンクを送信しました。メールを確認してリンクをクリックしてください。",
+      "magic_link_info": "パスワード不要！メールに届くリンクをクリックするだけで登録できます。",
+      "sending_magic_link": "登録リンクを送信中...",
+      "send_magic_link": "登録リンクを送信",
+      "already_have_account": "すでにアカウントをお持ちですか？",
+      "login_link": "ログイン",
+      "validation": {
+        "name_required": "名前を入力してください",
+        "email_required": "メールアドレスを入力してください",
+        "email_invalid": "有効なメールアドレスを入力してください",
+        "password_required": "パスワードを入力してください",
+        "password_min_length": "パスワードは8文字以上で入力してください",
+        "password_mismatch": "パスワードが一致しません"
+      },
+      "errors": {
+        "signup_failed": "サインアップに失敗しました。もう一度お試しください。",
+        "google_signup_failed": "Googleサインアップに失敗しました。"
+      }
+    },
+    "forgot_password": {
+      "title": "パスワードをお忘れですか？",
+      "subtitle": "パスワードをリセット",
+      "description": "登録済みのメールアドレスを入力してください。パスワードリセットのリンクをお送りします。",
+      "email_label": "メールアドレス",
+      "email_placeholder": "user@example.com",
+      "send_button": "リセットメールを送信",
+      "sending": "送信中...",
+      "success_title": "メールを送信しました！",
+      "success_message": "{email} 宛にパスワードリセットのリンクを送信しました。メールをご確認いただき、リンクをクリックして新しいパスワードを設定してください。",
+      "success_note": "※ メールが届かない場合は、迷惑メールフォルダもご確認ください。",
+      "back_to_login": "ログインページに戻る",
+      "try_different_email": "別のメールアドレスで試す",
+      "back_to_login_short": "ログインに戻る",
+      "or": "または",
+      "signup_link": "新規アカウントを作成",
+      "validation": {
+        "email_required": "メールアドレスを入力してください",
+        "email_invalid": "有効なメールアドレスを入力してください"
+      },
+      "errors": {
+        "user_not_found": "このメールアドレスは登録されていません",
+        "send_failed": "パスワードリセットメールの送信に失敗しました。もう一度お試しください。"
+      }
+    },
+    "reset_password": {
+      "title": "パスワードリセット",
+      "subtitle": "新しいパスワードを設定",
+      "description": "新しいパスワードを入力してください。セキュリティのため、8文字以上で大文字・小文字・数字を含めてください。",
+      "new_password_label": "新しいパスワード",
+      "new_password_placeholder": "8文字以上",
+      "confirm_password_label": "パスワード確認",
+      "confirm_password_placeholder": "パスワードを再入力",
+      "password_hint": "大文字・小文字・数字を含む8文字以上",
+      "update_button": "パスワードを更新",
+      "updating": "パスワードを更新中...",
+      "success_title": "パスワードを更新しました！",
+      "success_message": "新しいパスワードでログインできるようになりました。3秒後にログインページへ移動します...",
+      "login_now": "今すぐログインする",
+      "back_to_login": "ログインページに戻る",
+      "validation": {
+        "password_required": "パスワードを入力してください",
+        "password_min_length": "パスワードは8文字以上で入力してください",
+        "password_pattern": "パスワードは大文字・小文字・数字を含む必要があります",
+        "confirm_password_required": "パスワード確認を入力してください",
+        "password_mismatch": "パスワードが一致しません"
+      },
+      "errors": {
+        "invalid_link": "無効なリセットリンクです。もう一度パスワードリセットをリクエストしてください。",
+        "update_failed": "パスワードの更新に失敗しました。もう一度お試しください。"
+      }
+    },
+    "promotion_modal": {
+      "last_trial_title": "最後の無料体験です！",
+      "more_features_title": "より多くの機能をご利用ください",
+      "trial_ended": "無料体験回数が終了しました。全機能をご利用いただくには無料登録が必要です",
+      "next_trial_needed": "次回から全機能をご利用いただくには無料登録が必要です",
+      "remaining_trials": "あと{count}回の無料体験が残っています",
+      "unlimited_access": "2026年1月末まで無制限でご利用いただけます",
+      "campaign_badge": "🔥 2026年1月末まで全プラン無料！",
+      "benefits": {
+        "history_save": {
+          "title": "分析履歴の保存",
+          "description": "過去の分析結果を永続的に保存・管理"
+        },
+        "countermeasure_package": {
+          "title": "対策パッケージ生成",
+          "description": "短期・中期・長期の具体的な改善策を自動生成"
+        },
+        "pdf_export": {
+          "title": "PDF・画像エクスポート",
+          "description": "分析結果を報告書形式でダウンロード"
+        },
+        "unlimited_use": {
+          "title": "無制限利用",
+          "description": "2026年1月末まで全機能を回数制限なし"
+        }
+      },
+      "register_button": "無料で登録して全機能を利用",
+      "registering": "登録中...",
+      "continue_trial": "無料体験を継続（あと{count}回）",
+      "footer_notes": "• アカウント登録は無料です\n• クレジットカード登録は不要です\n• 2026年1月末まで全機能が無料でご利用いただけます"
+    }
+  }
+}

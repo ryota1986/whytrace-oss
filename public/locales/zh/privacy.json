@@ -1,0 +1,55 @@
+{
+  "privacy": {
+    "title": "隐私政策",
+    "last_updated": "最后更新",
+    "consent": {
+      "title": "欢迎使用Quick 5-Why AI",
+      "description": "使用本服务需要同意以下条款",
+      "important_warning": "重要：机密信息提醒",
+      "warning_detail": "本服务会将分析内容发送至OpenAI的API。请勿输入商业机密、个人信息或其他保密数据。",
+      "ai_explanation": "AI分析原理",
+      "data_sent": "本服务将以下信息发送至OpenAI API进行分析：",
+      "data_types": {
+        "industry": "行业信息",
+        "problem": "问题描述",
+        "causes": "各阶段输入的原因"
+      },
+      "data_retention": "**发送的数据仅用于分析，不会用于OpenAI训练，OpenAI将在30天后删除。**",
+      "data_storage": "数据存储",
+      "storage_detail": "分析历史存储在您设备的本地存储中。不会保存在我们的服务器上。您可以随时从浏览器设置中删除。",
+      "checkboxes": {
+        "privacy_terms": "我同意隐私政策和服务条款",
+        "data_submission": "我理解并同意将数据发送至OpenAI API进行分析（仅分析、不训练、30天后删除）",
+        "age_confirmation": "我确认已满13岁"
+      },
+      "buttons": {
+        "decline": "不同意",
+        "accept": "同意并开始"
+      }
+    }
+  },
+  
+  "terms": {
+    "title": "服务条款",
+    "last_updated": "最后更新"
+  },
+  
+  "settings": {
+    "title": "设置",
+    "privacy_settings": "隐私设置",
+    "privacy_description": "隐私和数据设置",
+    "consent_date": "同意日期",
+    "consent_info": "隐私政策同意",
+    "data_management": "数据管理",
+    "data_description": "管理存储的数据",
+    "delete_warning": "数据存储在您设备的本地存储中。删除后将失去所有分析历史，无法恢复。",
+    "delete_all_data": "删除所有数据",
+    "delete_confirmation": "最终确认",
+    "delete_confirm_message": "确定要删除所有数据吗？此操作无法撤销。",
+    "delete_success": "删除完成",
+    "delete_success_message": "所有数据已成功删除。正在跳转到主页...",
+    "app_info": "应用信息",
+    "version": "版本",
+    "last_update": "最后更新"
+  }
+}

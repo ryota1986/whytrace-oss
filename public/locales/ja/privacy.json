@@ -1,0 +1,60 @@
+{
+  "privacy": {
+    "title": "プライバシーポリシー",
+    "last_updated": "最終更新日",
+    "consent": {
+      "title": "WhyTrace Connectへようこそ",
+      "description": "本サービスを利用するには、以下の内容に同意していただく必要があります",
+      "important_warning": "重要: 機密情報に関する注意",
+      "warning_detail": "本サービスは分析内容をOpenAI社のAPIに送信します。企業秘密、個人情報、その他の機密情報は入力しないでください。",
+      "ai_explanation": "AI分析の仕組み",
+      "data_sent": "本サービスは以下の情報をOpenAI APIに送信して分析を行います：",
+      "data_types": {
+        "industry": "業種情報",
+        "problem": "分析対象の問題内容",
+        "causes": "各段階で入力された原因"
+      },
+      "data_retention": "**送信されたデータは分析のみに使用され、OpenAIの学習には一切用いられません。分析完了後はOpenAI側で30日後に削除されます。**",
+      "data_storage": "データの保存",
+      "storage_detail": "分析履歴はお使いのデバイスのローカルストレージに保存されます。開発者のサーバーには保存されません。ブラウザの設定からいつでも削除できます。",
+      "checkboxes": {
+        "privacy_terms": "プライバシーポリシーおよび利用規約に同意します",
+        "data_submission": "分析のためにOpenAI APIにデータが送信されることを理解し、同意します（分析専用、学習不使用、30日後削除）",
+        "age_confirmation": "私は13歳以上であることを確認します"
+      },
+      "buttons": {
+        "decline": "同意しない",
+        "accept": "同意して開始"
+      }
+    }
+  },
+  
+  "terms": {
+    "title": "利用規約",
+    "last_updated": "最終更新日"
+  },
+  
+  "settings": {
+    "title": "設定",
+    "privacy_settings": "プライバシー設定",
+    "privacy_description": "プライバシーとデータに関する設定",
+    "consent_date": "同意日時",
+    "consent_info": "プライバシーポリシーへの同意",
+    "data_management": "データ管理",
+    "data_description": "保存されているデータの管理",
+    "delete_warning": "データはお使いのデバイスのローカルストレージに保存されています。削除するとすべての分析履歴が失われ、復元できません。",
+    "delete_all_data": "すべてのデータを削除",
+    "delete_confirmation": "最終確認",
+    "delete_confirm_message": "本当にすべてのデータを削除しますか？この操作は取り消せません。",
+    "delete_success": "削除完了",
+    "delete_success_message": "すべてのデータが正常に削除されました。ホームページへ移動します...",
+    "app_info": "アプリケーション情報",
+    "version": "バージョン",
+    "last_update": "最終更新日"
+  },
+
+  "protection_enabled": "プライバシー保護有効",
+  "protection_disabled": "プライバシー保護無効",
+  "protection_active": "プライバシー保護作動中",
+  "will_be_masked": "個人情報は自動的にマスクされます"
+}

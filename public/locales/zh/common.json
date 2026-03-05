@@ -1,0 +1,607 @@
+{
+  "app_name": "Quick 5-Why AI",
+  "app_description": "面向制造业的AI辅助5Why分析工具",
+  "tagline": "高效识别问题的根本原因",
+  
+  "nav": {
+    "home": "首页",
+    "analysis": "分析",
+    "settings": "设置",
+    "subscription": "套餐",
+    "privacy": "隐私政策",
+    "terms": "服务条款"
+  },
+  
+  "actions": {
+    "start": "开始",
+    "continue": "继续",
+    "complete": "完成",
+    "cancel": "取消",
+    "save": "保存",
+    "delete": "删除",
+    "back": "返回",
+    "next": "下一步",
+    "close": "关闭",
+    "confirm": "确认",
+    "retry": "重试"
+  },
+  
+  "common": {
+    "loading": "加载中...",
+    "error": "错误",
+    "success": "成功",
+    "warning": "警告",
+    "info": "信息",
+    "required": "必填",
+    "optional": "选填"
+  },
+
+  "privacy": {
+    "protection_enabled": "隐私保护已启用",
+    "protection_disabled": "隐私保护已禁用",
+    "auto_mask_notice": "个人信息和机密信息将自动屏蔽。"
+  },
+  
+  "languages": {
+    "ja": "日本語",
+    "en": "English",
+    "zh": "中文"
+  },
+
+  "tutorial": {
+    "guide_title": "使用指南 - 从问题到解决方案",
+    "guide_description": "从问题输入到对策完成的详细操作说明",
+    "welcome_title": "欢迎使用 WhyTrace Connect！",
+    "welcome_description": "我们将通过5个清晰的步骤向您说明如何操作屏幕的各个部分。即使是首次使用的用户也能顺利完成分析到对策。",
+    "skip_tutorial": "跳过此指南",
+    "start_tutorial": "查看操作指南",
+    "next_step": "下一操作",
+    "previous_step": "上一操作",
+    "finish_tutorial": "指南完成！开始分析",
+    "help_button": "操作指南",
+    "sample_problems": {
+      "manufacturing": "产品A的不良率比上月增加了2%，导致客户投诉增加"
+    },
+    "tips": {
+      "tip_1": "[提示] 用具体数字和变化描述问题，如「XX从□□恶化到△△」，以获得更准确的AI原因建议",
+      "tip_2": "[提示] 在每个层级从「人员、设备、方法、环境」4个角度考虑原因以减少遗漏",
+      "tip_3": "[提示] 如果发现AI遗漏的现场因素，请使用「手动添加」按钮添加。现场知识可提高分析质量"
+    },
+    "start_with_sample": "使用此示例开始",
+    "onboarding": {
+      "step1": {
+        "title": "AI自动分析",
+        "badge": "全自动",
+        "description": "只需输入问题，AI就会自动生成5层原因分析和对策。让您从繁琐的分析工作中解放出来。",
+        "feature1": "一键全自动分析",
+        "feature2": "5层深度根本原因调查",
+        "feature3": "自动生成对策包"
+      },
+      "step2": {
+        "title": "用示例体验一下",
+        "badge": "实时演示",
+        "description": "通过真实的制造业问题体验AI自动分析。看看分析是如何一步步展开的。",
+        "sample_title": "制造业示例问题",
+        "try_button": "使用此示例开始自动分析"
+      },
+      "step3": {
+        "title": "准备就绪！",
+        "badge": "开始使用",
+        "description": "输入您的问题并开始AI自动分析。完成后可将结果导出为PDF。",
+        "feature1": "选择行业并输入问题",
+        "feature2": "AI自动生成原因和对策",
+        "feature3": "将分析结果下载为PDF"
+      },
+      "start_button": "开始分析"
+    }
+  },
+
+  "analysis_flow": {
+    "new_analysis_confirm": "结束当前分析并开始新分析？\\n※ 当前内容不会被保存。"
+  },
+
+  "error": {
+    "print_window_blocked": "无法打开打印窗口。请检查您的弹窗拦截器设置。"
+  },
+  
+  "footer": {
+    "copyright": "© 2025 Quick 5-Why AI株式会社. 保留所有权利。",
+    "support": "支持",
+    "contact": "联系我们",
+    "commercialTransactions": "特定商业交易法说明"
+  },
+
+  "app_title": "Quick 5-Why AI",
+  "app_subtitle": "面向制造业的AI辅助5Why分析工具",
+
+  "home": {
+    "mainValue": {
+      "title": "业界首创！带证据页码的5-Why分析",
+      "subtitle": "AI驱动知识库分析",
+      "description": "参考您的技术文档，提供带有具体证据和页码的5-Why分析。确保ISO 9001审核和内部审批所需的可追溯性。"
+    },
+    "badges": {
+      "aiPowered": "AI驱动",
+      "evidenceBased": "带证据页码",
+      "iso9001": "ISO 9001就绪"
+    },
+    "features": {
+      "evidenceBased": {
+        "title": "显示证据页码",
+        "description": "参考操作手册、维护指南和故障历史，提供具体页码和引用。",
+        "badge": "新功能"
+      },
+      "privacy": {
+        "title": "完全隐私保护",
+        "description": "上传的文档在分析后自动删除。不存储任何数据。"
+      },
+      "manufacturing": {
+        "title": "专注制造业",
+        "description": "提供符合ISO 9001和IATF 16949等质量标准的分析框架。"
+      },
+      "affordable": {
+        "title": "压倒性价格优势",
+        "description": "以不到竞争对手1/10的价格提供企业级功能。"
+      }
+    },
+    "comparison": {
+      "title": "竞品对比",
+      "product": "产品",
+      "price": "价格",
+      "evidence": "证据",
+      "ai": "AI分析",
+      "note": "* 价格基于2025年7月各官方网站信息"
+    }
+  },
+
+  "category": {
+    "human": "人为因素",
+    "technical": "技术因素",
+    "process": "流程因素",
+    "environment": "环境因素",
+    "culture": "文化・组织因素",
+    "uncategorized": "未分类"
+  },
+
+  "industries": {
+    "manufacturing": "制造业",
+    "service": "服务业",
+    "healthcare": "医疗保健",
+    "finance": "金融保险",
+    "education": "教育",
+    "retail": "零售业",
+    "transportation": "运输物流",
+    "construction": "建筑业",
+    "energy": "能源",
+    "agriculture": "农林渔业",
+    "government": "政府机构",
+    "nonprofit": "非营利组织",
+    "consulting": "咨询服务",
+    "technology": "科技IT",
+    "real_estate": "房地产",
+    "media": "媒体广告",
+    "hospitality": "酒店餐饮",
+    "automotive": "汽车",
+    "aerospace": "航空航天",
+    "pharmaceuticals": "制药",
+    "food_beverage": "食品饮料",
+    "textiles": "纺织服装",
+    "chemicals": "化工",
+    "electronics": "电子设备",
+    "mining": "采矿业",
+    "other": "其他"
+  },
+
+  "landing": {
+    "hero": {
+      "badge": "结构化思维AI工具",
+      "title": "5个为什么，找到真正答案。",
+      "app_name": "WhyTrace Connect",
+      "description_1": "ChatGPT提供答案。WhyTrace引导你的思考过程。",
+      "description_2": "将任何问题结构化为5个层次，发现根本原因和解决方案。",
+      "start_free": "免费开始",
+      "learn_more": "了解更多"
+    },
+    "stats": {
+      "time": "5分钟",
+      "time_desc": "识别根本原因",
+      "free": "2个月",
+      "free_desc": "完全免费",
+      "secure": "安全",
+      "secure_desc": "隐私保护",
+      "multilang": "多语言",
+      "multilang_desc": "日英支持"
+    },
+    "features": {
+      "title": "引导思考的AI，而非强加答案",
+      "subtitle": "与ChatGPT不同，我们构建您的思维过程以获得真正理解",
+      "ai_analysis": {
+        "title": "结构化思维指导",
+        "description": "AI提出正确问题，将您的思维组织成5个层次。从表面理解到深层理解。"
+      },
+      "privacy_protection": {
+        "title": "隐私保护功能",
+        "description": "自动检测个人信息和机密信息并进行屏蔽。放心分析实际案例。※不保证100%检测。"
+      },
+      "manual_addition": {
+        "title": "手动候选项添加支持",
+        "description": "可手动添加AI遗漏的观点或现场知识。人AI协作提高分析准确性。"
+      },
+      "hierarchical_perspective": {
+        "title": "分层视角模板",
+        "description": "根据分析深度提供适当的问题和视角。实现更有条理、更全面的分析。"
+      },
+      "countermeasure_package": {
+        "title": "综合对策包",
+        "description": "自动生成短期、中期、长期对策和预防措施。包含监控计划的实用建议。"
+      },
+      "time_saving": {
+        "title": "大幅缩短分析时间",
+        "description": "几分钟内完成传统5-Why分析。减少团队会议时间，专注于实施解决方案。"
+      }
+    },
+    "use_cases": {
+      "title": "涵盖所有\"为什么？\"",
+      "subtitle": "从个人挑战到商业问题，结构化思维提供清晰解决方案",
+      "list": [
+        "职业决策",
+        "人际关系问题",
+        "习惯养成",
+        "销售下滑分析",
+        "员工流失",
+        "质量问题",
+        "学习效率"
+      ]
+    },
+    "pricing": {
+      "title": "标准套餐特惠！2个月免费",
+      "subtitle": "2025年3月底前免费使用全部功能。无需信用卡注册。",
+      "free_plan": "免费套餐",
+      "standard_plan": "标准版",
+      "professional_plan": "专业版",
+      "period_free": "限时免费",
+      "period_month": "/月",
+      "free_description": "推荐个人使用",
+      "standard_description": "2025年3月底前免费！推荐所有用户",
+      "professional_description": "计划2025年下半年发布",
+      "start_free": "免费开始",
+      "start_now": "立即免费开始",
+      "notify_release": "获取发布通知",
+      "recommended": "推荐",
+      "note_free": "※功能有限制",
+      "note_standard": "※2025年4月起每月¥980（年付¥8,800）",
+      "note_professional": "※开发中功能可能会变更",
+      "bottom_note_1": "2025年3月底前免费试用全部功能",
+      "bottom_note_2": "• 无需账户注册 • 无需信用卡 • 无使用限制",
+      "view_detailed_pricing": "查看详细价格方案",
+      "features": {
+        "free": [
+          "每月最多3次分析",
+          "基础5-Why分析",
+          "最多3层分析",
+          "AI原因候选生成",
+          "无对策建议",
+          "多语言支持（日/英/中）",
+          "超出使用不可"
+        ],
+        "standard": [
+          "期间内无限次数",
+          "所有功能可用",
+          "质量改进·安全对策对应",
+          "图像导出支持",
+          "隐私保护功能",
+          "多语言支持（日/英/中）",
+          "邮件支持",
+          "高品质分析结果"
+        ],
+        "professional": [
+          "标准功能全部",
+          "PDF/Excel导出",
+          "团队使用功能",
+          "使用统计仪表板",
+          "API提供",
+          "优先支持",
+          "定制功能",
+          "导入咨询"
+        ]
+      }
+    },
+    "cta": {
+      "title": "思维与解决方案，来自 WhyTrace Connect。",
+      "subtitle": "将\"模糊\"变为\"清晰\"。通过结构化思维找到真正答案",
+      "button": "免费整理思路"
+    },
+    "nav": {
+      "how_to_use": "使用方法"
+    },
+    "footer": {
+      "tagline": "结构化思维AI工具",
+      "product": "产品",
+      "features": "功能",
+      "pricing": "价格",
+      "use_cases": "使用案例",
+      "support": "支持",
+      "user_manual": "用户手册",
+      "privacy_policy": "隐私政策",
+      "developer_info": "开发者信息",
+      "terms": "服务条款",
+      "copyright": "© 2024 WhyTrace Connect. 保留所有权利。"
+    }
+  },
+
+  "howto": {
+    "badge": "使用指南",
+    "title": "WhyTrace Connect 使用方法",
+    "subtitle": "通过AI辅助5Why分析高效识别根本原因",
+    "benefits": {
+      "title": "功能与效果",
+      "subtitle": "革命性改进传统分析方法，短时间内实现可靠成果",
+      "time_saving": {
+        "title": "大幅缩短分析时间",
+        "description": "将通常需要2-3小时的5Why分析缩短至5-10分钟完成。减少80%的会议时间，专注于执行。"
+      },
+      "ai_analysis": {
+        "title": "先进AI分析支持",
+        "description": "基于ChatGPT的高级分析引擎，利用行业特定见解推荐最优原因候选项。"
+      },
+      "privacy": {
+        "title": "隐私保护功能",
+        "description": "输入数据尽可能脱敏，分析后删除。设计时考虑了机密信息保护。"
+      },
+      "structured": {
+        "title": "结构化分析框架",
+        "description": "5层系统性分析确保针对根本原因的解决方案，而非表面症状的对症治疗。"
+      },
+      "collaborative": {
+        "title": "增强团队协作",
+        "description": "可视化分析树确保所有团队成员共享相同理解。支持建设性讨论和共识建立。"
+      },
+      "export": {
+        "title": "专业报告",
+        "description": "立即生成PDF报告。自动创建适合高管汇报和审计合规的专业质量文档。"
+      }
+    },
+    "steps": {
+      "title": "6步完成",
+      "subtitle": "直观操作使任何人都能进行专业的根本原因分析",
+      "step1": {
+        "title": "定义问题",
+        "description": "选择您的行业并具体描述正在发生的问题。包含数字和时间框架可提高准确性。"
+      },
+      "step2": {
+        "title": "生成AI候选项",
+        "description": "AI根据行业知识和过往案例自动生成可能的原因候选项。您也可以添加独特的观点。"
+      },
+      "step3": {
+        "title": "选择并深入分析原因",
+        "description": "从建议中选择高度相关的候选项。点击每个原因分析更深层次。"
+      },
+      "step4": {
+        "title": "层次化分析",
+        "description": "重复\"为什么？\"5次直至根本原因。在每层从人员、设备、方法和环境角度全面分析。"
+      },
+      "step5": {
+        "title": "生成对策包",
+        "description": "针对已识别的根本原因自动生成短期、中期和长期对策。提出可执行且有效的解决方案。"
+      },
+      "step6": {
+        "title": "导出报告",
+        "description": "将分析结果和对策导出为专业PDF报告。用于内部共享和报告创建。"
+      }
+    },
+    "scenarios": {
+      "title": "使用场景",
+      "subtitle": "适用于所有行业和部门的问题解决",
+      "quality": {
+        "title": "质量改进",
+        "description": "识别所有质量相关问题的根本原因，包括制造缺陷、投诉处理和服务质量下降。"
+      },
+      "project": {
+        "title": "项目管理",
+        "description": "系统分析项目问题如交付延迟、成本超支和范围变更，制定对策。"
+      },
+      "customer": {
+        "title": "客户满意度",
+        "description": "深入研究客户相关挑战如流失、满意度下降和投诉增加，得出基本改进方案。"
+      }
+    },
+    "cta": {
+      "title": "立即开始分析",
+      "subtitle": "免费试用所有功能",
+      "start_button": "开始分析",
+      "manual_button": "查看详细手册"
+    }
+  },
+
+  "pdf_report": {
+    "title": "5Why分析报告",
+    "industry": "行业",
+    "created_date": "创建日期",
+    "completion_depth": "完成深度",
+    "analysis_target_problem": "分析目标问题",
+    "identified_root_causes": "识别的根本原因",
+    "countermeasures_list": "■ 对策列表",
+    "terminal_cause": "末端原因",
+    "depth_level": "深度级别",
+    "measure_type": "对策类型",
+    "item": "项目",
+    "selection_reason": "选择理由",
+    "expected_effect": "预期效果",
+    "effectiveness_indicator": "效果测量指标",
+    "priority_days": "优先级・天数",
+    "preventive_measures": "预防措施",
+    "short_term_measures": "短期对策<br/>（1-3个月）",
+    "medium_term_measures": "中期对策<br/>（3-12个月）",
+    "long_term_measures": "长期对策<br/>（1年以上）",
+    "days_unit": "天",
+    "generated_at": "生成时间",
+    "iso_compliance": ""
+  },
+
+  "auth": {
+    "login": {
+      "title": "登录",
+      "subtitle": "登录您的账户",
+      "description": "登录您的账户开始分析",
+      "magic_link_description": "输入您的邮箱，我们将发送登录链接",
+      "home_button": "返回首页",
+      "email_label": "邮箱地址",
+      "email_placeholder": "user@example.com",
+      "password_label": "密码",
+      "password_placeholder": "请输入密码",
+      "forgot_password": "忘记密码了？",
+      "google_login": "用Google登录",
+      "google_login_loading": "正在用Google登录...",
+      "email_login": "用邮箱登录",
+      "login_loading": "登录中...",
+      "login_success": "登录成功！正在跳转...",
+      "demo_login": "演示登录",
+      "no_account": "还没有账户？",
+      "signup_link": "注册",
+      "magic_link_sent_title": "登录链接已发送！",
+      "magic_link_sent_message": "我们已向 {{email}} 发送登录链接。请查看您的邮箱并点击链接。",
+      "magic_link_check_inbox": "请检查您的收件箱",
+      "magic_link_spam_note": "如果未收到邮件，请检查垃圾邮件文件夹。",
+      "try_different_email": "尝试其他邮箱",
+      "magic_link_info": "无需密码！只需点击邮件中的链接即可登录。",
+      "sending_magic_link": "正在发送登录链接...",
+      "send_magic_link": "发送登录链接",
+      "validation": {
+        "email_required": "请输入邮箱地址",
+        "email_invalid": "请输入有效的邮箱地址",
+        "password_required": "请输入密码"
+      },
+      "errors": {
+        "login_failed": "登录失败。请检查您的邮箱地址和密码。",
+        "google_login_failed": "Google登录失败。",
+        "magic_link_failed": "发送登录链接失败。请重试。"
+      }
+    },
+    "signup": {
+      "title": "创建账户",
+      "subtitle": "创建您的账户开始分析",
+      "description": "立即免费开始",
+      "magic_link_description": "输入您的邮箱，我们将发送注册链接",
+      "name_label": "姓名",
+      "name_placeholder": "张三",
+      "email_label": "邮箱地址",
+      "email_placeholder": "user@example.com",
+      "password_label": "密码",
+      "password_placeholder": "8位及以上字符",
+      "confirm_password_label": "确认密码",
+      "confirm_password_placeholder": "重新输入密码",
+      "google_signup": "用Google注册",
+      "google_signup_loading": "正在用Google注册...",
+      "divider": "或",
+      "email_signup": "用邮箱创建账户",
+      "signup_loading": "正在创建账户...",
+      "privacy_notice": "创建账户即表示您同意我们的",
+      "terms_link": "服务条款",
+      "privacy_link": "隐私政策",
+      "privacy_agreement": "。",
+      "success_title": "账户创建成功！",
+      "success_message": "我们已向{email}发送确认邮件。请点击邮件中的链接激活您的账户。",
+      "magic_link_sent_title": "注册链接已发送！",
+      "magic_link_sent_message": "我们已向 {{email}} 发送注册链接。请查看您的邮箱并点击链接。",
+      "magic_link_info": "无需密码！只需点击邮件中的链接即可注册。",
+      "sending_magic_link": "正在发送注册链接...",
+      "send_magic_link": "发送注册链接",
+      "already_have_account": "已有账户？",
+      "login_link": "登录",
+      "validation": {
+        "name_required": "请输入姓名",
+        "email_required": "请输入邮箱地址",
+        "email_invalid": "请输入有效的邮箱地址",
+        "password_required": "请输入密码",
+        "password_min_length": "密码至少需要8位字符",
+        "password_mismatch": "密码不匹配"
+      },
+      "errors": {
+        "signup_failed": "注册失败。请重试。",
+        "google_signup_failed": "Google注册失败。"
+      }
+    },
+    "forgot_password": {
+      "title": "忘记密码了？",
+      "subtitle": "重置密码",
+      "description": "请输入您注册的邮箱地址，我们将发送密码重置链接。",
+      "email_label": "邮箱地址",
+      "email_placeholder": "user@example.com",
+      "send_button": "发送重置邮件",
+      "sending": "发送中...",
+      "success_title": "邮件已发送！",
+      "success_message": "我们已向{email}发送密码重置链接。请查看您的邮件并点击链接设置新密码。",
+      "success_note": "※ 如果没有收到邮件，请检查垃圾邮件文件夹。",
+      "back_to_login": "返回登录页",
+      "try_different_email": "尝试其他邮箱",
+      "back_to_login_short": "返回登录",
+      "or": "或",
+      "signup_link": "创建新账户",
+      "validation": {
+        "email_required": "请输入邮箱地址",
+        "email_invalid": "请输入有效的邮箱地址"
+      },
+      "errors": {
+        "user_not_found": "此邮箱地址未注册",
+        "send_failed": "发送密码重置邮件失败。请重试。"
+      }
+    },
+    "reset_password": {
+      "title": "重置密码",
+      "subtitle": "设置新密码",
+      "description": "请输入您的新密码。为了安全，请使用至少8位字符，包含大小写字母和数字。",
+      "new_password_label": "新密码",
+      "new_password_placeholder": "8位及以上字符",
+      "confirm_password_label": "确认密码",
+      "confirm_password_placeholder": "重新输入密码",
+      "password_hint": "8位及以上字符，包含大小写字母和数字",
+      "update_button": "更新密码",
+      "updating": "正在更新密码...",
+      "success_title": "密码更新成功！",
+      "success_message": "您现在可以使用新密码登录了。3秒后将跳转到登录页...",
+      "login_now": "立即登录",
+      "back_to_login": "返回登录页",
+      "validation": {
+        "password_required": "请输入密码",
+        "password_min_length": "密码至少需要8位字符",
+        "password_pattern": "密码必须包含大小写字母和数字",
+        "confirm_password_required": "请确认密码",
+        "password_mismatch": "密码不匹配"
+      },
+      "errors": {
+        "invalid_link": "无效的重置链接。请重新申请密码重置。",
+        "update_failed": "密码更新失败。请重试。"
+      }
+    },
+    "promotion_modal": {
+      "last_trial_title": "这是您的最后一次免费试用！",
+      "more_features_title": "获取更多功能",
+      "trial_ended": "您的免费试用已结束。请免费注册以使用所有功能",
+      "next_trial_needed": "下次需要免费注册才能使用所有功能",
+      "remaining_trials": "剩余{count}次免费试用",
+      "campaign_badge": "🔥 所有计划免费至2026年1月底！",
+      "benefits": {
+        "history_save": {
+          "title": "分析历史存储",
+          "description": "永久保存和管理过去的分析结果"
+        },
+        "countermeasure_package": {
+          "title": "对策包生成",
+          "description": "自动生成具体的短期、中期和长期改进措施"
+        },
+        "pdf_export": {
+          "title": "PDF和图像导出",
+          "description": "以报告格式下载分析结果"
+        },
+        "unlimited_use": {
+          "title": "无限使用",
+          "description": "所有功能无限制使用至2026年1月底"
+        }
+      },
+      "register_button": "免费注册并使用所有功能",
+      "registering": "注册中...",
+      "continue_trial": "继续免费试用（剩余{count}次）",
+      "footer_notes": "• 账户注册免费\n• 无需信用卡\n• 所有功能免费至2026年1月底"
+    }
+  }
+}

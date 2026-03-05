@@ -1,0 +1,922 @@
+{
+  "app_name": "Quick 5-Why AI",
+  "app_description": "AI-Powered 5 Whys Analysis for Manufacturing",
+  "tagline": "Efficiently identify root causes of problems",
+  
+  "nav": {
+    "home": "Home",
+    "analysis": "Analysis",
+    "settings": "Settings",
+    "subscription": "Plan",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  
+  "actions": {
+    "start": "Start",
+    "continue": "Continue",
+    "complete": "Complete",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "back": "Back",
+    "next": "Next",
+    "close": "Close",
+    "confirm": "Confirm",
+    "retry": "Retry"
+  },
+  
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "warning": "Warning",
+    "info": "Information",
+    "required": "Required",
+    "optional": "Optional"
+  },
+
+  "error": {
+    "unexpected_error": "An unexpected error has occurred",
+    "error_occurred": "We apologize, but an error has occurred in the application.",
+    "try_refresh_or_home": "Please refresh the page or return to the home page and try again.",
+    "error_details": "Error Details:",
+    "stack_trace": "Stack Trace",
+    "retry": "Retry",
+    "go_home": "Go Home",
+    "contact_if_persists": "Please contact us if the problem persists.",
+    "analysis_error": "Analysis processing error occurred",
+    "analysis_problem": "A problem occurred during analysis processing.",
+    "reload_page": "Reload Page",
+    "depth_limit_reached": "Cannot expand further (depth limit reached)",
+    "terminal_node_error": "This node is marked as terminal",
+    "generation_failed": "Candidate generation failed",
+    "unknown_error": "Unknown error",
+    "select_active_node": "Please select an active node",
+    "node_limit_reached": "Node limit reached (maximum 40). Current: {{current}} nodes",
+    "child_limit_reached": "This node has reached the child limit (maximum 5)",
+    "candidate_parent_mismatch": "Candidate parent nodes do not match",
+    "expandable_nodes_none": "No expandable nodes available",
+    "auto_generation_error": "Auto-generation error",
+    "session_save_failed": "Failed to save session",
+    "session_not_found": "Session not found",
+    "load_error": "Load error",
+    "print_window_blocked": "Cannot open print window. Please check your popup blocker settings."
+  },
+
+  "save_complete_message": "Local save completed! Session ID: {{sessionId}}",
+
+  "privacy": {
+    "protection_enabled": "Privacy protection enabled",
+    "protection_disabled": "Privacy protection disabled",
+    "auto_mask_notice": "Personal and confidential information will be automatically masked.",
+    "protection_active": "Personal information will be automatically masked",
+    "will_be_masked": "Personal information will be automatically masked",
+    "consent": {
+      "important_warning": "Important Notice"
+    }
+  },
+
+  "analysis": {
+    "select_node_to_add": "Select a node to add candidates",
+    "add_manual_candidate": "Add manual candidate",
+    "enter_cause": "Enter cause description",
+    "add_candidate": "Add candidate",
+    "adding_to": "Adding to",
+    "depth": "Depth",
+    "ai_candidates": "AI Candidates",
+    "manual_input": "Manual Input",
+    "cause_candidates": "Cause Candidates",
+    "select_from_ai": "Select the most relevant causes from AI-generated candidates (Maximum 5)",
+    "perspective_help": "Analysis Perspective Help",
+    "perspective_guide": "Analysis Perspective Guide",
+    "focus_areas": "Focus Areas",
+    "key_questions": "Key Questions",
+    "current_level": "Current Level"
+  },
+
+  "node": {
+    "edit": "Edit",
+    "delete": "Delete",
+    "terminal_designate": "Mark as Terminal",
+    "terminal_undesignate": "Unmark Terminal",
+    "expanded": "Expanded",
+    "terminal": "Terminal",
+    "edited": "Edited",
+    "children": "Children",
+    "depth_limit": "Depth limit",
+    "branch_limit": "Branch limit",
+    "confirm_candidates": "Confirm candidates",
+    "add_factors": "Add factors",
+    "generating_factors": "Generating factors...",
+    "show_countermeasures": "Show Countermeasures",
+    "delete_confirm_title": "Delete this node?",
+    "delete_confirm_message": "All child nodes will also be deleted",
+    "save": "Save"
+  },
+
+  "session": {
+    "save": "Save",
+    "cancel": "Cancel"
+  },
+  
+  "languages": {
+    "ja": "日本語",
+    "en": "English",
+    "zh": "中文"
+  },
+  
+  "footer": {
+    "copyright": "© 2025 Quick 5-Why AI Inc. All rights reserved.",
+    "support": "Support",
+    "contact": "Contact",
+    "commercialTransactions": "Commercial Transactions Act"
+  },
+
+  "category": {
+    "human": "Human Factors",
+    "technical": "Technical Factors",
+    "process": "Process Factors",
+    "environment": "Environmental Factors",
+    "culture": "Cultural & Organizational",
+    "uncategorized": "Uncategorized"
+  },
+
+  "usage": {
+    "usage_statistics_dev": "Usage Statistics (for Developers)",
+    "price_tier": "Price Tier",
+    "founder_member": "Founder Member",
+    "early_adopter": "Early Adopter",
+    "standard": "Standard",
+    "price_protection": "Price Protection",
+    "month": "month",
+    "monthly_analyses": "Monthly Analyses",
+    "analyses_this_month": "Analyses executed this month",
+    "token_usage": "Token Usage",
+    "openai_api_tokens": "OpenAI API Tokens",
+    "estimated_api_cost": "Estimated API Cost",
+    "gpt_usage_fee": "GPT-3.5-turbo Usage Fee",
+    "cost_efficiency_analysis": "Cost Efficiency Analysis",
+    "profitability_at_current_price": "Profitability at current pricing",
+    "api_cost": "API Cost",
+    "profit_margin": "Profit Margin",
+    "analysis_metrics": "Analysis Metrics",
+    "monthly_usage": "Monthly Usage Status",
+    "total_analyses": "Total Analyses",
+    "total_tokens": "Total Token Consumption",
+    "cost_efficiency": "Cost Efficiency"
+  },
+  
+  "tutorial": {
+    "guide_title": "User Guide - From Problem to Solution",
+    "guide_description": "Detailed button operations from problem input to countermeasure completion",
+    "welcome_title": "Welcome to WhyTrace Connect!",
+    "welcome_description": "We'll explain which parts of the screen to operate and what you can do in 5 clear steps. Even first-time users can complete the analysis to countermeasures without getting lost.",
+    "step_1_title": "① Problem Input - 'Industry Selection' and 'Problem Input'",
+    "step_1_description": "[How to operate] Select your industry from the 'Industry' dropdown at the top left, then enter the problem in the large text box below. Click the 'Start Analysis' button after input. Writing specific numbers and situations helps AI analyze more accurately.",
+    "step_2_title": "② AI Candidate Selection - Choose cause candidates with 'Checkboxes'",
+    "step_2_description": "[How to operate] When AI-suggested cause candidates appear, check ✓ the ones that seem relevant (up to 8). Click the 'Proceed with selected candidates' button at the bottom. If you don't like the candidates, use the 'Add manually' button to add your own.",
+    "step_3_title": "③ Deeper Analysis - 'Click Nodes' to drill down",
+    "step_3_description": "[How to operate] Click on the circular shapes (nodes) of displayed causes to analyze them in more detail. Repeat 'Why does this cause occur?' to find the true root causes. Once you've drilled down sufficiently, proceed to the next step.",
+    "step_4_title": "④ Countermeasure Generation - Create solutions with 'Generate Countermeasures' button",
+    "step_4_description": "[How to operate] Once root causes are found, click the 'Generate Countermeasure Package' button at the top right. AI automatically suggests short-term (immediate), medium-term (1-3 months), and long-term (3+ months) countermeasures. Click each item to see detailed countermeasures.",
+    "step_5_title": "⑤ Save Results - Create report with 'PDF Export' button",
+    "step_5_description": "[How to operate] After completing analysis and countermeasures, click the 'PDF Export' button at the top right. A report combining analysis diagrams and countermeasures will be downloaded. This report can be used for meetings and reports.",
+    "skip_tutorial": "Skip this Guide",
+    "start_tutorial": "View Operation Guide",
+    "next_step": "Next Operation",
+    "previous_step": "Previous Operation",
+    "finish_tutorial": "Guide Complete! Start Analysis",
+    "help_button": "Operation Guide",
+    "sample_problems": {
+      "manufacturing": "Product A defect rate increased by 2% compared to last month, leading to more customer complaints",
+      "service": "Service response time increased from 30 seconds to 60 seconds on average",
+      "it": "System uptime decreased from 99% to 95%"
+    },
+    "tips": {
+      "tip_1": "[Tip] Describe problems like 'XX deteriorated from □□ to △△' with specific numbers and changes for more accurate AI cause suggestions",
+      "tip_2": "[Tip] Consider causes from 4 perspectives: 'People, Equipment, Methods, Environment' at each level to reduce gaps",
+      "tip_3": "[Tip] If you notice factors in the field that AI candidates missed, add them using the 'Add manually' button. Field knowledge improves analysis quality"
+    },
+    "start_with_sample": "Start with this sample",
+    "onboarding": {
+      "step1": {
+        "title": "AI Analyzes Automatically",
+        "badge": "Fully Automatic",
+        "description": "Just input your problem, and AI generates 5-layer cause analysis and countermeasures automatically. Free yourself from tedious analysis work.",
+        "feature1": "One-click fully automatic analysis",
+        "feature2": "5-layer deep root cause investigation",
+        "feature3": "Countermeasure packages auto-generated"
+      },
+      "step2": {
+        "title": "Try It With a Sample",
+        "badge": "Live Demo",
+        "description": "Experience AI auto-analysis with a real manufacturing problem. See how the analysis unfolds step by step.",
+        "sample_title": "Manufacturing Sample Problem",
+        "try_button": "Start Auto-Analysis with This Sample"
+      },
+      "step3": {
+        "title": "You're All Set!",
+        "badge": "Get Started",
+        "description": "Input your problem and start AI auto-analysis. Export your results as PDF when done.",
+        "feature1": "Select industry and input problem",
+        "feature2": "AI auto-generates causes and countermeasures",
+        "feature3": "Download analysis as PDF"
+      },
+      "start_button": "Start Analyzing"
+    }
+  },
+
+  "app_title": "Quick 5-Why AI",
+  "app_subtitle": "AI-Powered 5 Whys Analysis for Manufacturing",
+
+  "home": {
+    "mainValue": {
+      "title": "Industry First! Evidence-Based 5-Why Analysis",
+      "subtitle": "AI-Driven Knowledge Base Analysis",
+      "description": "References your technical documents to provide 5-Why analysis with specific evidence and page numbers. Ensures traceability required for ISO 9001 audits and internal approvals."
+    },
+    "badges": {
+      "aiPowered": "AI-Powered",
+      "evidenceBased": "Evidence-Based",
+      "iso9001": "ISO 9001 Ready"
+    },
+    "features": {
+      "evidenceBased": {
+        "title": "Shows Evidence Pages",
+        "description": "References operation manuals, maintenance guides, and failure histories with specific page numbers and citations.",
+        "badge": "New"
+      },
+      "privacy": {
+        "title": "Complete Privacy Protection",
+        "description": "Uploaded documents are automatically deleted after analysis. No data is ever stored."
+      },
+      "manufacturing": {
+        "title": "Manufacturing Focused",
+        "description": "Provides analysis framework compliant with quality standards like ISO 9001 and IATF 16949."
+      },
+      "affordable": {
+        "title": "Overwhelming Price Advantage",
+        "description": "Enterprise-grade features at less than 1/10th the price of competitors."
+      }
+    },
+    "comparison": {
+      "title": "Competitor Comparison",
+      "product": "Product",
+      "price": "Price",
+      "evidence": "Evidence",
+      "ai": "AI Analysis",
+      "note": "* Prices based on official websites as of July 2025"
+    }
+  },
+
+  "days": "days",
+  "resources": "resources",
+
+  "priority": {
+    "high": "High",
+    "medium": "Medium",
+    "low": "Low"
+  },
+  
+  "monitoring_plan": "Monitoring Plan",
+  "continuous_monitoring": "Continuous monitoring",
+  "frequency": "Frequency",
+  "frequency.daily": "Daily",
+  "frequency.weekly": "Weekly", 
+  "frequency.monthly": "Monthly",
+  "review_cycle": "Review Cycle",
+  "monitoring_metrics": "Monitoring Metrics",
+  "no_monitoring_metrics": "No monitoring metrics",
+  "alert_thresholds": "Alert Thresholds",
+  "no_threshold_data": "No threshold data",
+
+  "industries": {
+    "manufacturing": "Manufacturing",
+    "service": "Service Industry",
+    "healthcare": "Healthcare",
+    "finance": "Finance",
+    "education": "Education",
+    "retail": "Retail",
+    "transportation": "Transportation",
+    "construction": "Construction",
+    "energy": "Energy",
+    "agriculture": "Agriculture",
+    "government": "Government",
+    "nonprofit": "Non-profit",
+    "consulting": "Consulting",
+    "technology": "Technology",
+    "real_estate": "Real Estate",
+    "media": "Media",
+    "hospitality": "Hospitality",
+    "automotive": "Automotive",
+    "aerospace": "Aerospace",
+    "pharmaceuticals": "Pharmaceuticals",
+    "food_beverage": "Food & Beverage",
+    "textiles": "Textiles",
+    "chemicals": "Chemicals",
+    "electronics": "Electronics",
+    "mining": "Mining",
+    "other": "Other"
+  },
+
+  "landing": {
+    "hero": {
+      "badge": "AI Tool for Structured Thinking",
+      "title": "5 Whys to Real Answers.",
+      "app_name": "WhyTrace Connect",
+      "description_1": "ChatGPT gives you answers. WhyTrace guides your thinking process.",
+      "description_2": "Structure any problem into 5 layers and discover root causes with solutions.",
+      "start_free": "Start Free",
+      "learn_more": "Learn More"
+    },
+    "stats": {
+      "time": "5 min",
+      "time_desc": "to identify root cause",
+      "free": "2 months",
+      "free_desc": "completely free",
+      "secure": "Secure",
+      "secure_desc": "privacy protection",
+      "multilang": "Multilingual",
+      "multilang_desc": "Japanese/English"
+    },
+    "features": {
+      "title": "AI That Guides, Not Dictates",
+      "subtitle": "Unlike ChatGPT, we structure your thinking process for genuine understanding",
+      "ai_analysis": {
+        "title": "Structured Thinking Guide",
+        "description": "AI asks the right questions to organize your thoughts into 5 layers. From surface-level to deep understanding."
+      },
+      "privacy_protection": {
+        "title": "Privacy Protection Function",
+        "description": "Automatically detects and masks personal information and confidential data. Analyze real cases with confidence. ※100% detection not guaranteed."
+      },
+      "manual_addition": {
+        "title": "Manual Candidate Addition Support",
+        "description": "Manually add perspectives missed by AI or field knowledge. Human-AI collaboration improves analysis accuracy."
+      },
+      "hierarchical_perspective": {
+        "title": "Hierarchical Perspective Templates",
+        "description": "Provides appropriate questions and perspectives based on analysis depth. Enables more systematic and comprehensive analysis."
+      },
+      "countermeasure_package": {
+        "title": "Comprehensive Countermeasure Package",
+        "description": "Automatically generates short-term, medium-term, and long-term countermeasures and preventive measures. Practical proposals including monitoring plans."
+      },
+      "time_saving": {
+        "title": "Significantly Reduce Analysis Time",
+        "description": "Complete traditional 5-Why analysis in minutes. Reduce team meeting time and focus on implementing solutions."
+      }
+    },
+    "use_cases": {
+      "title": "Every \"Why?\" Covered",
+      "subtitle": "From personal challenges to business problems, structured thinking delivers clear solutions",
+      "list": [
+        "Career Decisions",
+        "Relationship Issues",
+        "Habit Formation",
+        "Sales Decline Analysis",
+        "Employee Turnover",
+        "Quality Issues",
+        "Learning Efficiency"
+      ]
+    },
+    "pricing": {
+      "title": "Standard Plan Special! 2 Months Free",
+      "subtitle": "Use all features for free until end March 2025. No credit card registration required.",
+      "free_plan": "Free Plan",
+      "standard_plan": "Standard",
+      "professional_plan": "Professional",
+      "period_free": "Limited Time Free",
+      "period_month": "/month",
+      "free_description": "Recommended for personal use",
+      "standard_description": "Free until end March 2025! Recommended for all users",
+      "professional_description": "Release planned for 2nd half 2025",
+      "start_free": "Start Free",
+      "start_now": "Start Free Now",
+      "notify_release": "Get Release Notification",
+      "recommended": "Recommended",
+      "note_free": "※Feature limitations apply",
+      "note_standard": "※¥980/month from April 2025 (¥8,800 annual)",
+      "note_professional": "※Features may change as under development",
+      "bottom_note_1": "Try all features for free until end March 2025",
+      "bottom_note_2": "• No account registration required • No credit card required • No usage limits",
+      "view_detailed_pricing": "View Detailed Pricing Plans",
+      "features": {
+        "free": [
+          "Up to 3 analyses per month",
+          "Basic why-why analysis",
+          "Analysis up to 3 levels",
+          "AI cause candidate generation",
+          "No countermeasure suggestions",
+          "Multilingual support (JP/EN/CN)",
+          "No excess usage allowed"
+        ],
+        "standard": [
+          "Unlimited analyses during period",
+          "All features available",
+          "Quality improvement & safety measures",
+          "Image export support",
+          "Privacy protection features",
+          "Multilingual support (JP/EN/CN)",
+          "Email support",
+          "High-quality analysis results"
+        ],
+        "professional": [
+          "All Standard features",
+          "PDF/Excel export",
+          "Team collaboration features",
+          "Usage statistics dashboard",
+          "API access",
+          "Priority support",
+          "Custom features",
+          "Implementation consulting"
+        ]
+      }
+    },
+    "cta": {
+      "title": "Thinking and Solutions, from WhyTrace Connect.",
+      "subtitle": "Turn \"vague\" into \"clear\". Find real answers through structured thinking",
+      "button": "Organize Your Thoughts Free"
+    },
+    "nav": {
+      "how_to_use": "How to Use"
+    },
+    "footer": {
+      "tagline": "AI Tool for Structured Thinking",
+      "product": "Product",
+      "features": "Features",
+      "pricing": "Pricing",
+      "use_cases": "Use Cases",
+      "support": "Support",
+      "user_manual": "User Manual",
+      "privacy_policy": "Privacy Policy",
+      "developer_info": "Developer Info",
+      "terms": "Terms of Service",
+      "copyright": "© 2024 WhyTrace Connect. All rights reserved."
+    }
+  },
+  
+  "trial": {
+    "select_plan": "Select Your Trial Plan",
+    "select_plan_description": "Choose a plan to start using Quick 5-Why AI",
+    "recommended": "Recommended",
+    "available_features": "Available Features",
+    "limitations": "Limitations",
+    "free": "Free",
+    "free_7days": "7 Days Free",
+    "note_after_trial": "※ After trial: $9.99/month",
+    "processing": "Processing...",
+    "start_free": "Start Free",
+    "start_7day_trial": "Start 7-Day Trial",
+    "note_auto_billing": "• Paid trial will automatically convert to monthly plan after 7 days",
+    "note_cancel_anytime": "• Cancel anytime",
+    "note_secure_payment": "• Secure payment processing protects your personal information",
+    "trial_remaining": "Free trial ends in {{days}} days",
+    "trial_ended": "Free trial has ended",
+    "free_version": "Free Version",
+    "upgrade": "Upgrade",
+    "upgrade_to_paid": "Upgrade to Paid Plan",
+    "feature_requires_paid_plan": "This feature requires a paid plan.",
+    "paid_plan_benefits": "Paid Plan Benefits",
+    "unlimited_session_save": "Unlimited session saves",
+    "json_pdf_export": "JSON/PDF bulk export",
+    "session_sharing": "Session sharing feature",
+    "auto_save": "Auto-save functionality",
+    "upgrade_now": "Upgrade Now"
+  },
+  
+  "session": {
+    "save": "Save",
+    "load": "Load",
+    "saved_count": "Saved: {{count}} / {{max}}",
+    "free_limit": "(Free version limit)",
+    "free_save_limit": "Free version allows saving up to 5 items. Upgrade to paid plan to remove this limit.",
+    "monthly_fee": "Monthly Fee",
+    "load_error": "Data loading error",
+    "session_loaded": "Session loaded: {{id}}",
+    "save_current": "Save Current Session",
+    "max_depth": "Max Depth",
+    "created": "Created",
+    "updated": "Updated",
+    "no_saved_sessions": "No saved sessions"
+  },
+  
+  "analysis_flow": {
+    "new_analysis_confirm": "End current analysis and start a new one?\\n※ Current content will not be saved.",
+    "node_count": "Node Count",
+    "perspective_guide": "Perspective Guide",
+    "processing": "Processing...",
+    "processing_stage": {
+      "short_term": "Processing short-term measures...",
+      "medium_term": "Processing medium-term measures...",
+      "long_term": "Processing long-term measures...",
+      "preventive": "Processing preventive measures...",
+      "saving": "Saving countermeasure data..."
+    }
+  },
+  
+  "subscription": {
+    "unlimited_analysis": "Unlimited analyses",
+    "persistent_history": "Persistent analysis history",
+    "pdf_excel_export": "PDF/Excel export",
+    "priority_support": "Priority support"
+  },
+  
+  "debug": {
+    "file_import": "Import File",
+    "export": "Export",
+    "file_read_error": "Failed to read file",
+    "clear_history_confirm": "Delete all debug history?",
+    "tool_title": "Countermeasure Generation Debug Tool",
+    "tool_description": "Analyze and debug the countermeasure package generation process",
+    "refresh_history": "Refresh History",
+    "clear_history": "Clear History",
+    "history_title": "Debug History",
+    "history_description": "Recent countermeasure package debug data",
+    "no_debug_data": "No debug data available",
+    "analysis_results": "Analysis Results",
+    "analysis_description": "Issues and improvement suggestions for selected data",
+    "select_debug_data": "Please select debug data",
+    "analyzing": "Analyzing...",
+    "summary": "Summary",
+    "issues": "Issues",
+    "suggestions": "Suggestions",
+    "detailed_data": "Detailed Data",
+    "detailed_data_description": "Comparison of raw AI data and processed data",
+    "basic_info": "Basic Information",
+    "node": "Node",
+    "category": "Category",
+    "depth": "Depth",
+    "generated_at": "Generated At",
+    "validation_results": "Validation Results",
+    "data_details": "Data Details",
+    "ai_raw_data": "Raw AI Data",
+    "processed_data": "Processed Data"
+  },
+  
+  "privacy_consent": {
+    "important_notice": "Do not include confidential information, personal information, or trade secrets. Submitted data will be processed on third-party servers."
+  },
+
+  "pricing": {
+    "title": "Pricing Plans",
+    "subtitle": "Choose the perfect plan for you. All plans are free until the end of December.",
+    "select_region": "Select Region",
+    "period": "month",
+    "free_now": "Free",
+    "recommended": "Recommended",
+    "campaign": {
+      "badge": "Limited Time Campaign",
+      "title": "🔥 All Plans Free Until End of January 2026!",
+      "description": "Try all features without credit card registration required."
+    },
+    "plans": {
+      "free": {
+        "name": "Free Plan",
+        "description": "Recommended for personal use",
+        "button": "Start Free",
+        "features": [
+          "Up to 3 analyses per month",
+          "Basic why-why analysis",
+          "Analysis up to 3 levels",
+          "AI cause candidate generation",
+          "No countermeasure suggestions",
+          "Multilingual support (JP/EN/CN)",
+          "Ads displayed",
+          "No excess usage allowed"
+        ]
+      },
+      "standard": {
+        "name": "Standard",
+        "description": "Recommended for all users",
+        "button": "Start Now",
+        "features": [
+          "Unlimited analyses during period",
+          "All features available",
+          "Quality improvement & safety measures",
+          "Image export support",
+          "Privacy protection features",
+          "Multilingual support (JP/EN/CN)",
+          "Email support",
+          "No credit card registration required"
+        ]
+      },
+      "professional": {
+        "name": "Professional",
+        "description": "Recommended for enterprises and teams",
+        "button": "Start Professional",
+        "features": [
+          "All Standard features",
+          "PDF/Excel export",
+          "Team collaboration features",
+          "Usage statistics dashboard",
+          "API access",
+          "Priority support",
+          "Custom features",
+          "Implementation consulting"
+        ]
+      }
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "q1": "How long is the free period?",
+      "a1": "All plans are available for free until January 31, 2026.",
+      "q2": "Is credit card registration required?",
+      "a2": "No credit card registration is required during the free period.",
+      "q3": "What happens after the free period ends?",
+      "a3": "Regular pricing for each plan will apply from February 1, 2026.",
+      "q4": "Can I change plans anytime?",
+      "a4": "Yes, you can change plans at any time."
+    }
+  },
+
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "warning": "Warning",
+    "info": "Information",
+    "required": "Required",
+    "optional": "Optional",
+    "back_to_home": "Back to Home",
+    "processing": "Processing..."
+  },
+
+  "howto": {
+    "badge": "User Guide",
+    "title": "How to Use WhyTrace Connect",
+    "subtitle": "Efficiently identify root causes with AI-powered 5 Why analysis",
+    "benefits": {
+      "title": "Features and Benefits",
+      "subtitle": "Revolutionary improvement over traditional analysis methods for reliable results in less time",
+      "time_saving": {
+        "title": "Dramatically Reduce Analysis Time",
+        "description": "Complete 5 Why analysis that typically takes 2-3 hours in just 5-10 minutes. Reduce meeting time by 80% and focus on execution."
+      },
+      "ai_analysis": {
+        "title": "Advanced AI Analysis Support",
+        "description": "ChatGPT-based advanced analysis engine leverages industry-specific insights to suggest optimal cause candidates."
+      },
+      "privacy": {
+        "title": "Privacy Protection Features",
+        "description": "Input data is masked as much as possible and deleted after analysis. Designed with confidential information protection in mind."
+      },
+      "structured": {
+        "title": "Structured Analysis Framework",
+        "description": "5-layer systematic analysis ensures solutions for root causes rather than superficial symptomatic treatments."
+      },
+      "collaborative": {
+        "title": "Enhanced Team Collaboration",
+        "description": "Visual analysis tree ensures all team members share the same understanding. Supports constructive discussion and consensus building."
+      },
+      "export": {
+        "title": "Professional Reports",
+        "description": "Instantly generate PDF reports. Automatically create professional-quality documents for executive reporting and audit compliance."
+      }
+    },
+    "steps": {
+      "title": "Complete in 6 Steps",
+      "subtitle": "Intuitive operation enables anyone to perform professional root cause analysis",
+      "step1": {
+        "title": "Define the Problem",
+        "description": "Select your industry and describe the occurring problem specifically. Including numbers and timeframes improves accuracy."
+      },
+      "step2": {
+        "title": "Generate AI Candidates",
+        "description": "AI automatically generates likely cause candidates from industry knowledge and past cases. You can also add your unique perspectives."
+      },
+      "step3": {
+        "title": "Select and Drill Down Causes",
+        "description": "Select highly relevant candidates from suggestions. Click each cause to analyze deeper layers."
+      },
+      "step4": {
+        "title": "Hierarchical Analysis",
+        "description": "Repeat 'Why?' 5 times to reach root causes. Comprehensively analyze from human, equipment, method, and environment perspectives at each layer."
+      },
+      "step5": {
+        "title": "Generate Countermeasure Package",
+        "description": "Automatically generate short-term, medium-term, and long-term countermeasures for identified root causes. Propose actionable and effective solutions."
+      },
+      "step6": {
+        "title": "Export Report",
+        "description": "Export analysis results and countermeasures as a professional PDF report. Use for internal sharing and report creation."
+      }
+    },
+    "scenarios": {
+      "title": "Use Cases",
+      "subtitle": "Applicable to problem-solving across all industries and departments",
+      "quality": {
+        "title": "Quality Improvement",
+        "description": "Identify root causes of all quality-related problems including manufacturing defects, complaint handling, and service quality decline."
+      },
+      "project": {
+        "title": "Project Management",
+        "description": "Systematically analyze project issues like delivery delays, cost overruns, and scope changes to develop countermeasures."
+      },
+      "customer": {
+        "title": "Customer Satisfaction",
+        "description": "Deep dive into customer-related challenges like churn, satisfaction decline, and complaint increases to derive essential improvements."
+      }
+    },
+    "cta": {
+      "title": "Start Your Analysis Now",
+      "subtitle": "Try all features for free",
+      "start_button": "Start Analysis",
+      "manual_button": "View Detailed Manual"
+    }
+  },
+
+  "pdf_report": {
+    "title": "5 Why Analysis Report",
+    "industry": "Industry",
+    "created_date": "Created Date",
+    "completion_depth": "Completion Depth",
+    "analysis_target_problem": "Analysis Target Problem",
+    "identified_root_causes": "Identified Root Causes",
+    "countermeasures_list": "■ Countermeasures List",
+    "terminal_cause": "Terminal Cause",
+    "depth_level": "Depth Level",
+    "measure_type": "Measure Type",
+    "item": "Item",
+    "selection_reason": "Selection Reason",
+    "expected_effect": "Expected Effect",
+    "effectiveness_indicator": "Effectiveness Indicator",
+    "priority_days": "Priority・Days",
+    "preventive_measures": "Preventive Measures",
+    "short_term_measures": "Short-term Measures<br/>(1-3 months)",
+    "medium_term_measures": "Medium-term Measures<br/>(3-12 months)",
+    "long_term_measures": "Long-term Measures<br/>(1+ years)",
+    "days_unit": "days",
+    "generated_at": "Generated At",
+    "iso_compliance": ""
+  },
+
+  "auth": {
+    "login": {
+      "title": "Sign In",
+      "subtitle": "Sign in to your account",
+      "description": "Sign in to your account to start analysis",
+      "magic_link_description": "Enter your email and we'll send you a login link",
+      "home_button": "Back to Home",
+      "email_label": "Email Address",
+      "email_placeholder": "user@example.com",
+      "password_label": "Password",
+      "password_placeholder": "Enter your password",
+      "forgot_password": "Forgot your password?",
+      "google_login": "Sign in with Google",
+      "google_login_loading": "Signing in with Google...",
+      "email_login": "Sign in with Email",
+      "login_loading": "Signing in...",
+      "login_success": "Sign in successful! Redirecting...",
+      "demo_login": "Demo Login",
+      "no_account": "Don't have an account?",
+      "signup_link": "Sign Up",
+      "magic_link_sent_title": "Login link sent!",
+      "magic_link_sent_message": "We've sent a login link to {{email}}. Please check your email and click the link.",
+      "magic_link_check_inbox": "Check your inbox",
+      "magic_link_spam_note": "If you don't see the email, please check your spam folder.",
+      "try_different_email": "Try a different email",
+      "magic_link_info": "No password needed! Just click the link in your email to sign in.",
+      "sending_magic_link": "Sending login link...",
+      "send_magic_link": "Send Login Link",
+      "validation": {
+        "email_required": "Please enter your email address",
+        "email_invalid": "Please enter a valid email address",
+        "password_required": "Please enter your password"
+      },
+      "errors": {
+        "login_failed": "Sign in failed. Please check your email address and password.",
+        "google_login_failed": "Google sign in failed.",
+        "magic_link_failed": "Failed to send login link. Please try again."
+      }
+    },
+    "signup": {
+      "title": "Create Account",
+      "subtitle": "Create your account to start analysis",
+      "description": "Get started for free today",
+      "magic_link_description": "Enter your email and we'll send you a signup link",
+      "name_label": "Full Name",
+      "name_placeholder": "John Doe",
+      "email_label": "Email Address",
+      "email_placeholder": "user@example.com",
+      "password_label": "Password",
+      "password_placeholder": "8+ characters",
+      "confirm_password_label": "Confirm Password",
+      "confirm_password_placeholder": "Re-enter your password",
+      "google_signup": "Sign up with Google",
+      "google_signup_loading": "Signing up with Google...",
+      "divider": "or",
+      "email_signup": "Create Account with Email",
+      "signup_loading": "Creating account...",
+      "privacy_notice": "By creating an account, you agree to our ",
+      "terms_link": "Terms of Service",
+      "privacy_link": "Privacy Policy",
+      "privacy_agreement": ".",
+      "success_title": "Account created successfully!",
+      "success_message": "We've sent a confirmation email to {email}. Please click the link in the email to activate your account.",
+      "magic_link_sent_title": "Signup link sent!",
+      "magic_link_sent_message": "We've sent a signup link to {{email}}. Please check your email and click the link.",
+      "magic_link_info": "No password needed! Just click the link in your email to sign up.",
+      "sending_magic_link": "Sending signup link...",
+      "send_magic_link": "Send Signup Link",
+      "already_have_account": "Already have an account?",
+      "login_link": "Sign In",
+      "validation": {
+        "name_required": "Please enter your name",
+        "email_required": "Please enter your email address",
+        "email_invalid": "Please enter a valid email address",
+        "password_required": "Please enter your password",
+        "password_min_length": "Password must be at least 8 characters",
+        "password_mismatch": "Passwords do not match"
+      },
+      "errors": {
+        "signup_failed": "Sign up failed. Please try again.",
+        "google_signup_failed": "Google sign up failed."
+      }
+    },
+    "forgot_password": {
+      "title": "Forgot your password?",
+      "subtitle": "Reset your password",
+      "description": "Enter your registered email address and we'll send you a password reset link.",
+      "email_label": "Email Address",
+      "email_placeholder": "user@example.com",
+      "send_button": "Send Reset Email",
+      "sending": "Sending...",
+      "success_title": "Email sent!",
+      "success_message": "We've sent a password reset link to {email}. Please check your email and click the link to set a new password.",
+      "success_note": "※ Please check your spam folder if you don't receive the email.",
+      "back_to_login": "Back to Sign In",
+      "try_different_email": "Try a different email",
+      "back_to_login_short": "Back to Sign In",
+      "or": "or",
+      "signup_link": "Create New Account",
+      "validation": {
+        "email_required": "Please enter your email address",
+        "email_invalid": "Please enter a valid email address"
+      },
+      "errors": {
+        "user_not_found": "This email address is not registered",
+        "send_failed": "Failed to send password reset email. Please try again."
+      }
+    },
+    "reset_password": {
+      "title": "Reset Password",
+      "subtitle": "Set a new password",
+      "description": "Enter your new password. For security, please use at least 8 characters including uppercase, lowercase, and numbers.",
+      "new_password_label": "New Password",
+      "new_password_placeholder": "8+ characters",
+      "confirm_password_label": "Confirm Password",
+      "confirm_password_placeholder": "Re-enter password",
+      "password_hint": "8+ characters with uppercase, lowercase, and numbers",
+      "update_button": "Update Password",
+      "updating": "Updating password...",
+      "success_title": "Password updated successfully!",
+      "success_message": "You can now sign in with your new password. Redirecting to sign in page in 3 seconds...",
+      "login_now": "Sign In Now",
+      "back_to_login": "Back to Sign In",
+      "validation": {
+        "password_required": "Please enter your password",
+        "password_min_length": "Password must be at least 8 characters",
+        "password_pattern": "Password must include uppercase, lowercase, and numbers",
+        "confirm_password_required": "Please confirm your password",
+        "password_mismatch": "Passwords do not match"
+      },
+      "errors": {
+        "invalid_link": "Invalid reset link. Please request a new password reset.",
+        "update_failed": "Failed to update password. Please try again."
+      }
+    },
+    "promotion_modal": {
+      "last_trial_title": "This is your last free trial!",
+      "more_features_title": "Access more features",
+      "trial_ended": "Your free trial has ended. Please register for free to access all features",
+      "next_trial_needed": "Free registration is required to access all features from next time",
+      "remaining_trials": "{count} free trials remaining",
+      "unlimited_access": "Unlimited access until end of January 2026",
+      "campaign_badge": "🔥 All plans free until end of January 2026!",
+      "benefits": {
+        "history_save": {
+          "title": "Analysis History Storage",
+          "description": "Permanently save and manage past analysis results"
+        },
+        "countermeasure_package": {
+          "title": "Countermeasure Package Generation",
+          "description": "Auto-generate specific short, medium, and long-term improvement measures"
+        },
+        "pdf_export": {
+          "title": "PDF & Image Export",
+          "description": "Download analysis results in report format"
+        },
+        "unlimited_use": {
+          "title": "Unlimited Usage",
+          "description": "All features unlimited until end of January 2026"
+        }
+      },
+      "register_button": "Register for Free & Access All Features",
+      "registering": "Registering...",
+      "continue_trial": "Continue free trial ({count} remaining)",
+      "footer_notes": "• Account registration is free\n• No credit card required\n• All features free until end of January 2026"
+    }
+  }
+}
