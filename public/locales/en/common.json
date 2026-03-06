@@ -166,65 +166,16 @@
     "total_tokens": "Total Token Consumption",
     "cost_efficiency": "Cost Efficiency"
   },
-  
-  "tutorial": {
-    "guide_title": "User Guide - From Problem to Solution",
-    "guide_description": "Detailed button operations from problem input to countermeasure completion",
-    "welcome_title": "Welcome to WhyTrace OSS!",
-    "welcome_description": "We'll explain which parts of the screen to operate and what you can do in 5 clear steps. Even first-time users can complete the analysis to countermeasures without getting lost.",
-    "step_1_title": "① Problem Input - 'Industry Selection' and 'Problem Input'",
-    "step_1_description": "[How to operate] Select your industry from the 'Industry' dropdown at the top left, then enter the problem in the large text box below. Click the 'Start Analysis' button after input. Writing specific numbers and situations helps AI analyze more accurately.",
-    "step_2_title": "② AI Candidate Selection - Choose cause candidates with 'Checkboxes'",
-    "step_2_description": "[How to operate] When AI-suggested cause candidates appear, check ✓ the ones that seem relevant (up to 8). Click the 'Proceed with selected candidates' button at the bottom. If you don't like the candidates, use the 'Add manually' button to add your own.",
-    "step_3_title": "③ Deeper Analysis - 'Click Nodes' to drill down",
-    "step_3_description": "[How to operate] Click on the circular shapes (nodes) of displayed causes to analyze them in more detail. Repeat 'Why does this cause occur?' to find the true root causes. Once you've drilled down sufficiently, proceed to the next step.",
-    "step_4_title": "④ Countermeasure Generation - Create solutions with 'Generate Countermeasures' button",
-    "step_4_description": "[How to operate] Once root causes are found, click the 'Generate Countermeasure Package' button at the top right. AI automatically suggests short-term (immediate), medium-term (1-3 months), and long-term (3+ months) countermeasures. Click each item to see detailed countermeasures.",
-    "step_5_title": "⑤ Save Results - Create report with 'PDF Export' button",
-    "step_5_description": "[How to operate] After completing analysis and countermeasures, click the 'PDF Export' button at the top right. A report combining analysis diagrams and countermeasures will be downloaded. This report can be used for meetings and reports.",
-    "skip_tutorial": "Skip this Guide",
-    "start_tutorial": "View Operation Guide",
-    "next_step": "Next Operation",
-    "previous_step": "Previous Operation",
-    "finish_tutorial": "Guide Complete! Start Analysis",
-    "help_button": "Operation Guide",
-    "sample_problems": {
-      "manufacturing": "Product A defect rate increased by 2% compared to last month, leading to more customer complaints",
-      "service": "Service response time increased from 30 seconds to 60 seconds on average",
-      "it": "System uptime decreased from 99% to 95%"
-    },
-    "tips": {
-      "tip_1": "[Tip] Describe problems like 'XX deteriorated from □□ to △△' with specific numbers and changes for more accurate AI cause suggestions",
-      "tip_2": "[Tip] Consider causes from 4 perspectives: 'People, Equipment, Methods, Environment' at each level to reduce gaps",
-      "tip_3": "[Tip] If you notice factors in the field that AI candidates missed, add them using the 'Add manually' button. Field knowledge improves analysis quality"
-    },
-    "start_with_sample": "Start with this sample",
-    "onboarding": {
-      "step1": {
-        "title": "AI Analyzes Automatically",
-        "badge": "Fully Automatic",
-        "description": "Just input your problem, and AI generates 5-layer cause analysis and countermeasures automatically. Free yourself from tedious analysis work.",
-        "feature1": "One-click fully automatic analysis",
-        "feature2": "5-layer deep root cause investigation",
-        "feature3": "Countermeasure packages auto-generated"
-      },
-      "step2": {
-        "title": "Try It With a Sample",
-        "badge": "Live Demo",
-        "description": "Experience AI auto-analysis with a real manufacturing problem. See how the analysis unfolds step by step.",
-        "sample_title": "Manufacturing Sample Problem",
-        "try_button": "Start Auto-Analysis with This Sample"
-      },
-      "step3": {
-        "title": "You're All Set!",
-        "badge": "Get Started",
-        "description": "Input your problem and start AI auto-analysis. Export your results as PDF when done.",
-        "feature1": "Select industry and input problem",
-        "feature2": "AI auto-generates causes and countermeasures",
-        "feature3": "Download analysis as PDF"
-      },
-      "start_button": "Start Analyzing"
-    }
+
+  "tree_command": {
+    "toggle_button": "Edit Tree",
+    "panel_title": "Edit tree with natural language",
+    "placeholder": "e.g., Change 'Equipment degradation' to 'Lack of periodic inspection'",
+    "destructive_warning": "This operation includes node deletion.",
+    "cancel": "Cancel",
+    "apply": "Apply",
+    "hint": "Press Enter to send. Use instructions like 'change...', 'delete...', 'add... under...'.",
+    "apply_failed": "Failed to apply operations"
   },
 
   "app_title": "Quick 5-Why AI",

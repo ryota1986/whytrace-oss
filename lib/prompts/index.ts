@@ -743,6 +743,140 @@ function generateFrameworkCountermeasurePerspectives(
   return perspectives[frameworkId]?.[language] || perspectives['general'][language];
 }
 
+// ツリーコマンド用プロンプト設定
+export const TREE_COMMAND_CONFIG: PromptConfig = {
+  model: process.env.OPENAI_MODEL_TREE_COMMAND || 'gpt-4.1-mini',
+  temperature: 0.3,
+  maxTokens: 1000,
+};
+
+/**
+ * ツリーコマンド用システムプロンプト
+ */
+export function generateTreeCommandSystemPrompt(language: string = 'ja'): string {
+  if (language === 'en') {
+    return `You are a 5-Why analysis tree editor. Given a tree structure and a natural language instruction, output JSON operations to modify the tree.
+
+Supported operations:
+- updateLabel: Change a node's text. Requires nodeId and newLabel.
+- deleteNode: Delete a node and its children. Requires nodeId.
+- addChild: Add a child node. Requires nodeId (parent), childLabel, and childCategory.
+- toggleTerminal: Toggle terminal flag. Requires nodeId.
+- replaceSubtree: Replace all children of a node. Requires nodeId and newChildren array.
+
+Valid categories: human, technical, process, environment, culture, man, machine, material, method, measurement, software, hardware, liveware, procedures, product, price, place, promotion, code, configuration, infrastructure, dependencies, capacity, automation, monitoring, people, organization.
+
+IMPORTANT:
+- Only use nodeIds that exist in the provided tree.
+- Never delete the root node (depth 0).
+- If the instruction is ambiguous, set ambiguous=true and provide clarificationNeeded.
+- Set confidence (0-1) based on how clearly the instruction maps to operations.
+
+Output JSON format:
+{
+  "operations": [...],
+  "explanation": "Brief description of what was done",
+  "confidence": 0.9,
+  "ambiguous": false,
+  "clarificationNeeded": null
+}`;
+  } else if (language === 'zh') {
+    return `你是一个5-Why分析树编辑器。根据给定的树结构和自然语言指令，输出JSON操作来修改树。
+
+支持的操作：
+- updateLabel：更改节点文本。需要nodeId和newLabel。
+- deleteNode：删除节点及其子节点。需要nodeId。
+- addChild：添加子节点。需要nodeId（父节点）、childLabel和childCategory。
+- toggleTerminal：切换末端标记。需要nodeId。
+- replaceSubtree：替换节点的所有子节点。需要nodeId和newChildren数组。
+
+重要：
+- 只使用树中存在的nodeId。
+- 不要删除根节点（depth 0）。
+- 如果指令模糊，设置ambiguous=true并提供clarificationNeeded。
+- 根据指令与操作的匹配程度设置confidence（0-1）。
+
+输出JSON格式：
+{
+  "operations": [...],
+  "explanation": "操作说明",
+  "confidence": 0.9,
+  "ambiguous": false,
+  "clarificationNeeded": null
+}`;
+  } else {
+    return `あなたは5Why分析ツリーの編集AIです。ツリー構造と自然言語の指示を受け取り、ツリーを修正するJSON操作を出力してください。
+
+サポートする操作：
+- updateLabel：ノードのテキストを変更。nodeIdとnewLabelが必要。
+- deleteNode：ノードとその子ノードを削除。nodeIdが必要。
+- addChild：子ノードを追加。nodeId（親）、childLabel、childCategoryが必要。
+- toggleTerminal：末端フラグの切替。nodeIdが必要。
+- replaceSubtree：ノードの子ノードを全て置換。nodeIdとnewChildren配列が必要。
+
+有効なカテゴリ：human, technical, process, environment, culture, man, machine, material, method, measurement, software, hardware, liveware, procedures, product, price, place, promotion, code, configuration, infrastructure, dependencies, capacity, automation, monitoring, people, organization
+
+重要：
+- ツリーに存在するnodeIdのみ使用すること。
+- ルートノード（depth 0）は削除不可。
+- 指示が曖昧な場合はambiguous=trueにし、clarificationNeededを設定。
+- 指示と操作の対応度に基づきconfidence（0-1）を設定。
+
+出力JSON形式：
+{
+  "operations": [...],
+  "explanation": "実行した内容の簡潔な説明",
+  "confidence": 0.9,
+  "ambiguous": false,
+  "clarificationNeeded": null
+}`;
+  }
+}
+
+/**
+ * ツリーコマンド用ユーザープロンプト
+ */
+export function generateTreeCommandUserPrompt(
+  instruction: string,
+  treeText: string,
+  activeNodeId?: string,
+  language: string = 'ja'
+): string {
+  const activeNodeHint = activeNodeId
+    ? (language === 'en'
+      ? `Currently selected node: ${activeNodeId}`
+      : language === 'zh'
+      ? `当前选中的节点：${activeNodeId}`
+      : `現在選択中のノード：${activeNodeId}`)
+    : '';
+
+  if (language === 'en') {
+    return `Current tree:
+${treeText}
+${activeNodeHint}
+
+Instruction: ${instruction}
+
+Output the operations as JSON.`;
+  } else if (language === 'zh') {
+    return `当前树结构：
+${treeText}
+${activeNodeHint}
+
+指令：${instruction}
+
+请以JSON格式输出操作。`;
+  } else {
+    return `現在のツリー：
+${treeText}
+${activeNodeHint}
+
+指示：${instruction}
+
+操作をJSON形式で出力してください。`;
+  }
+}
+
 /**
  * 対策生成用ユーザープロンプト
  */

@@ -55,6 +55,11 @@ const GeneratingLoadingDialog = dynamic(() => import('./GeneratingLoadingDialog'
   loading: () => <div className="animate-pulse bg-gray-200 rounded h-48"></div>,
   ssr: false,
 });
+
+const NLCommandInput = dynamic(() => import('./NLCommandInput').then(mod => ({ default: mod.NLCommandInput })), {
+  ssr: false,
+});
+
 import { Button } from './ui/button';
 import { Card } from './ui/card';
 import { Badge } from './ui/badge';
@@ -94,8 +99,6 @@ import { exportToMermaidPDF } from '@/lib/mermaidPdfExportV2';
 import { useTransition } from 'react';
 import { useRouter } from 'next/navigation';
 import { mapApiCountermeasurePackage } from '@/lib/apiMapper';
-import { HelpButton, TutorialGuide } from './TutorialGuide';
-import { useTutorial } from '@/hooks/useTutorial';
 import { logger } from '@/lib/logger';
 import { getCategoryColorClasses, getCategoryDisplayLabel } from '@/lib/frameworks';
 
@@ -125,13 +128,6 @@ function AnalysisViewV2Inner({ locale = 'ja' }: { locale?: 'ja' | 'en' | 'zh' })
   const { fitView } = useReactFlow();
   const { t, i18n } = useTranslation();
   const router = useRouter();
-  const {
-    openTutorial,
-    isTutorialOpen,
-    closeTutorial,
-    completeTutorial,
-    skipTutorial
-  } = useTutorial();
   const {
     currentSession,
     currentCandidates,
@@ -1325,16 +1321,6 @@ function AnalysisViewV2Inner({ locale = 'ja' }: { locale?: 'ja' | 'en' | 'zh' })
                 <HelpCircle className="h-4 w-4" />
                 <span className="hidden lg:inline text-xs">{t('analysis:ui.perspective_view')}</span>
               </Button>
-              <Button
-                size="sm"
-                variant="ghost"
-                onClick={openTutorial}
-                title={t('analysis:ui.usage_guide')}
-                className="flex items-center gap-1"
-              >
-                <HelpCircle className="h-4 w-4" />
-                <span className="hidden lg:inline text-xs">{t('analysis:ui.guide_view')}</span>
-              </Button>
               <Separator orientation="vertical" className="h-6 hidden sm:block" />
               {/* 統合PDF出力ボタンのみ - レスポンシブ対応 */}
               <div className="flex items-center gap-1 lg:gap-2 flex-wrap">
@@ -1441,6 +1427,9 @@ function AnalysisViewV2Inner({ locale = 'ja' }: { locale?: 'ja' | 'en' | 'zh' })
             <Controls />
           </ReactFlow>
         </div>
+
+        {/* 自然言語ツリー修正 */}
+        <NLCommandInput />
 
         {/* 対策生成中のオーバーレイ表示 */}
         {isGeneratingCountermeasures && (
@@ -1623,21 +1612,6 @@ function AnalysisViewV2Inner({ locale = 'ja' }: { locale?: 'ja' | 'en' | 'zh' })
           </Alert>
         </div>
       )}
-
-      {/* チュートリアルガイド */}
-      <TutorialGuide
-        open={isTutorialOpen}
-        onOpenChange={(open) => {
-          if (!open) {
-            skipTutorial();
-          }
-          closeTutorial();
-        }}
-        onStartWithSample={(sampleIndustry, sampleProblem) => {
-          // 分析画面では既に開始されているためスキップ
-          completeTutorial();
-        }}
-      />
 
       {/* ホーム確認ダイアログ */}
       <Dialog open={showHomeConfirmDialog} onOpenChange={setShowHomeConfirmDialog}>

@@ -24,8 +24,6 @@ import { INDUSTRY_KEYS, type IndustryKey, type FrameworkId } from '@/types';
 import { getFrameworkOptions, getFrameworksForIndustry, getAutoFramework, type AnalysisMode, type AnalysisApproach } from '@/lib/frameworks';
 import { Grid, Zap, Edit3, CheckCircle, AlertCircle, GitBranch, Network, Shield, Star } from 'lucide-react';
 import { LanguageSelector } from './LanguageSelector';
-import { TutorialGuide, HelpButton } from './TutorialGuide';
-import { useTutorial } from '@/hooks/useTutorial';
 import { useTranslation } from 'react-i18next';
 import { checkPrivacy } from '@/lib/privacy';
 import { validateProblemInput, formatValidationMessage } from '@/lib/validation';
@@ -39,14 +37,6 @@ export function StartFormV2({ locale = 'ja' }: StartFormV2Props) {
   const router = useRouter();
   const { startNewAnalysis } = useAnalysisStoreV2();
   const { t, i18n } = useTranslation(['common', 'analysis']);
-  const {
-    isTutorialOpen,
-    openTutorial,
-    closeTutorial,
-    completeTutorial,
-    skipTutorial,
-  } = useTutorial();
-
   // 言語設定の初期化
   useEffect(() => {
     if (locale && i18n.language !== locale) {
@@ -338,33 +328,6 @@ export function StartFormV2({ locale = 'ja' }: StartFormV2Props) {
   };
 
   /**
-   * チュートリアルでサンプル問題を使用して開始
-   */
-  const handleStartWithSample = (sampleIndustry: string, sampleProblem: string) => {
-    setIndustry(sampleIndustry as IndustryKey);
-    setProblem(sampleProblem);
-
-    // チュートリアル完了をマーク
-    completeTutorial();
-
-    // サンプル業種に基づくフレームワーク推奨を取得
-    const sampleFramework = getFrameworksForIndustry(sampleIndustry)[0] || 'general';
-
-    startNewAnalysis(sampleIndustry as IndustryKey, sampleProblem, sampleFramework);
-    router.push(getAnalysisPath());
-  };
-
-  /**
-   * チュートリアルを閉じる時の処理
-   */
-  const handleTutorialClose = (open: boolean) => {
-    if (!open) {
-      skipTutorial();
-    }
-    closeTutorial();
-  };
-
-  /**
    * 再分析（保存済みの分析と同じ条件で新規プロジェクトを作成）
    */
   const handleReanalyze = (savedIndustry: string, savedProblem: string, savedFramework: string) => {
@@ -385,14 +348,6 @@ export function StartFormV2({ locale = 'ja' }: StartFormV2Props) {
     <>
       <div className="min-h-screen flex items-center justify-center p-4">
         <div className="w-full max-w-2xl animate-fade-in">
-
-        {/* トップナビゲーション */}
-        <div className="flex justify-end items-center mb-6">
-          <div className="flex items-center gap-3">
-            {/* ヘルプボタン */}
-            <HelpButton onOpenTutorial={openTutorial} />
-          </div>
-        </div>
 
         {/* ヘッダー */}
         <div className="text-center mb-8">
@@ -820,13 +775,6 @@ export function StartFormV2({ locale = 'ja' }: StartFormV2Props) {
         </div>
       </div>
     </div>
-
-    {/* チュートリアルガイド */}
-    <TutorialGuide
-      open={isTutorialOpen}
-      onOpenChange={handleTutorialClose}
-      onStartWithSample={handleStartWithSample}
-    />
 
     </>
   );

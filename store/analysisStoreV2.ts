@@ -65,6 +65,9 @@ interface AnalysisStateV2 {
   setWhyTree: (whyTree: any) => void;
   setCountermeasures: (countermeasures: any[]) => void;
 
+  // 直接ノード追加（NLコマンド用）
+  addChildNode: (parentId: string, label: string, category: CauseCategory) => void;
+
   // レイアウト切り替え
   toggleLayoutMode: () => void;
 }
@@ -598,6 +601,95 @@ export const useAnalysisStoreV2 = create<AnalysisStateV2>()(
           set({
             currentSession: sessionWithHistory,
             currentCandidates: []
+          });
+        },
+
+        /**
+         * 直接子ノード追加（NLコマンド用）
+         */
+        addChildNode: (parentId: string, label: string, category: CauseCategory) => {
+          const { currentSession } = get();
+          if (!currentSession) return;
+
+          const parentNode = currentSession.nodes.find(n => n.id === parentId);
+          if (!parentNode) return;
+
+          const totalNodeCount = currentSession.nodes.length;
+          if (totalNodeCount + 1 > MAX_TOTAL_NODES) {
+            set({ error: i18n.t('error.node_limit_reached', { current: totalNodeCount, ns: 'common' }) });
+            return;
+          }
+
+          const currentChildCount = currentSession.nodes.filter(
+            n => n.data.parentId === parentId
+          ).length;
+
+          if (currentChildCount + 1 > MAX_BRANCHES_PER_NODE) {
+            set({ error: i18n.t('error.child_limit_reached', { ns: 'common' }) });
+            return;
+          }
+
+          const newDepth = parentNode.data.depth + 1;
+          const newNodeId = `node-${Date.now()}-cmd-${Math.random().toString(36).substr(2, 9)}`;
+
+          const newNode: WhyNode = {
+            id: newNodeId,
+            data: {
+              label,
+              depth: newDepth,
+              category,
+              isActive: false,
+              isExpanded: false,
+              isTerminal: false,
+              parentId,
+              childCount: 0,
+              childIds: [],
+              isEdited: false,
+              hasCountermeasure: false,
+            },
+            position: calculateNodePosition(newDepth, currentChildCount, currentChildCount + 1),
+            type: 'whyNode',
+            style: {}
+          };
+
+          const newEdge: WhyEdge = {
+            id: `edge-${parentId}-${newNodeId}`,
+            source: parentId,
+            target: newNodeId,
+            animated: true,
+            style: { stroke: getDepthColor(newDepth), strokeWidth: 2 }
+          };
+
+          const updatedNodes = currentSession.nodes.map(n =>
+            n.id === parentId
+              ? {
+                  ...n,
+                  data: {
+                    ...n.data,
+                    childCount: currentChildCount + 1,
+                    childIds: [...(n.data.childIds || []), newNodeId],
+                    isTerminal: false,
+                    hasCountermeasure: false,
+                  }
+                }
+              : n
+          );
+
+          const allNodes = [...updatedNodes, newNode];
+          const { layoutMode } = get();
+          const optimizedNodes = applyLayout(allNodes, layoutMode);
+
+          const newSessionState = {
+            ...currentSession,
+            nodes: optimizedNodes,
+            edges: [...currentSession.edges, newEdge],
+            completedDepth: Math.max(currentSession.completedDepth, newDepth),
+          };
+
+          const sessionWithHistory = addToHistory(newSessionState, '追加');
+
+          set({
+            currentSession: sessionWithHistory,
           });
         },
 

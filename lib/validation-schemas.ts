@@ -120,6 +120,20 @@ export const AnalysisContextSchema = z.object({
   frameworkId: FrameworkIdSchema.default('general').optional()
 });
 
+// ツリーコマンド リクエストスキーマ
+export const TreeCommandRequestSchema = z.object({
+  instruction: safeTextTransform(500).refine(
+    (text) => text.length >= 2,
+    { message: '指示は2文字以上必要です' }
+  ),
+  tree: z.string().min(1, 'ツリーデータが必要です'),
+  language: z.enum(['ja', 'en', 'zh']).default('ja'),
+  industry: z.string().optional(),
+  problem: z.string().optional(),
+  frameworkId: FrameworkIdSchema.default('general').optional(),
+  activeNodeId: z.string().optional(),
+});
+
 /**
  * 検証エラーをユーザーフレンドリーなメッセージに変換
  */

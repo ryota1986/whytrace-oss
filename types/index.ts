@@ -361,3 +361,31 @@ export interface BatchGenerationError {
   retryable: boolean;
   timestamp: number;
 }
+
+// ツリー修正操作の型定義
+export type TreeOperationType =
+  | 'updateLabel'
+  | 'deleteNode'
+  | 'addChild'
+  | 'toggleTerminal'
+  | 'replaceSubtree';
+
+export interface TreeOperation {
+  type: TreeOperationType;
+  nodeId: string;
+  // updateLabel
+  newLabel?: string;
+  // addChild
+  childLabel?: string;
+  childCategory?: CauseCategory;
+  // replaceSubtree
+  newChildren?: { label: string; category: CauseCategory }[];
+}
+
+export interface TreeCommandResponse {
+  operations: TreeOperation[];
+  explanation: string;
+  confidence: number;
+  ambiguous: boolean;
+  clarificationNeeded?: string;
+}

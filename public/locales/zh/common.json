@@ -48,52 +48,15 @@
     "zh": "中文"
   },
 
-  "tutorial": {
-    "guide_title": "使用指南 - 从问题到解决方案",
-    "guide_description": "从问题输入到对策完成的详细操作说明",
-    "welcome_title": "欢迎使用 WhyTrace OSS！",
-    "welcome_description": "我们将通过5个清晰的步骤向您说明如何操作屏幕的各个部分。即使是首次使用的用户也能顺利完成分析到对策。",
-    "skip_tutorial": "跳过此指南",
-    "start_tutorial": "查看操作指南",
-    "next_step": "下一操作",
-    "previous_step": "上一操作",
-    "finish_tutorial": "指南完成！开始分析",
-    "help_button": "操作指南",
-    "sample_problems": {
-      "manufacturing": "产品A的不良率比上月增加了2%，导致客户投诉增加"
-    },
-    "tips": {
-      "tip_1": "[提示] 用具体数字和变化描述问题，如「XX从□□恶化到△△」，以获得更准确的AI原因建议",
-      "tip_2": "[提示] 在每个层级从「人员、设备、方法、环境」4个角度考虑原因以减少遗漏",
-      "tip_3": "[提示] 如果发现AI遗漏的现场因素，请使用「手动添加」按钮添加。现场知识可提高分析质量"
-    },
-    "start_with_sample": "使用此示例开始",
-    "onboarding": {
-      "step1": {
-        "title": "AI自动分析",
-        "badge": "全自动",
-        "description": "只需输入问题，AI就会自动生成5层原因分析和对策。让您从繁琐的分析工作中解放出来。",
-        "feature1": "一键全自动分析",
-        "feature2": "5层深度根本原因调查",
-        "feature3": "自动生成对策包"
-      },
-      "step2": {
-        "title": "用示例体验一下",
-        "badge": "实时演示",
-        "description": "通过真实的制造业问题体验AI自动分析。看看分析是如何一步步展开的。",
-        "sample_title": "制造业示例问题",
-        "try_button": "使用此示例开始自动分析"
-      },
-      "step3": {
-        "title": "准备就绪！",
-        "badge": "开始使用",
-        "description": "输入您的问题并开始AI自动分析。完成后可将结果导出为PDF。",
-        "feature1": "选择行业并输入问题",
-        "feature2": "AI自动生成原因和对策",
-        "feature3": "将分析结果下载为PDF"
-      },
-      "start_button": "开始分析"
-    }
+  "tree_command": {
+    "toggle_button": "编辑树",
+    "panel_title": "用自然语言编辑树",
+    "placeholder": "例如：将「设备劣化」改为「定期检查未实施」",
+    "destructive_warning": "此操作包含节点删除。",
+    "cancel": "取消",
+    "apply": "应用",
+    "hint": "按Enter发送。支持「修改...」「删除...」「在...下添加...」等指令。",
+    "apply_failed": "操作应用失败"
   },
 
   "analysis_flow": {

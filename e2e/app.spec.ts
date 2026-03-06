@@ -1,14 +1,5 @@
 import { test, expect } from '@playwright/test';
 
-// 各テスト前にチュートリアルをスキップ
-async function dismissTutorial(page: import('@playwright/test').Page) {
-  const skipBtn = page.getByRole('button', { name: 'このガイドをスキップ' });
-  if (await skipBtn.isVisible({ timeout: 3000 }).catch(() => false)) {
-    await skipBtn.click();
-    await page.waitForTimeout(500);
-  }
-}
-
 test.describe('WhyTrace OSS - トップページ', () => {
   test('トップページが表示される', async ({ page }) => {
     await page.goto('/');
@@ -18,7 +9,7 @@ test.describe('WhyTrace OSS - トップページ', () => {
 
   test('StartFormV2が正しく表示される', async ({ page }) => {
     await page.goto('/');
-    await dismissTutorial(page);
+
 
     // 業種選択のcomboboxが存在する
     const industryCombobox = page.getByTestId('industry-select');
@@ -37,7 +28,7 @@ test.describe('WhyTrace OSS - トップページ', () => {
 
   test('業種を選択できる', async ({ page }) => {
     await page.goto('/');
-    await dismissTutorial(page);
+
 
     // 業種comboboxをクリック
     const industryCombobox = page.getByTestId('industry-select');
@@ -55,7 +46,7 @@ test.describe('WhyTrace OSS - トップページ', () => {
 
   test('問題文を入力できる', async ({ page }) => {
     await page.goto('/');
-    await dismissTutorial(page);
+
 
     const textarea = page.locator('textarea').first();
     await textarea.fill('製造ラインで不良品が増加している');
@@ -65,7 +56,7 @@ test.describe('WhyTrace OSS - トップページ', () => {
 
   test('バリデーション: 未入力で分析開始するとエラー表示', async ({ page }) => {
     await page.goto('/');
-    await dismissTutorial(page);
+
 
     // 何も入力せずに分析開始ボタンをクリック
     const startButton = page.getByTestId('start-analysis-button');
@@ -80,7 +71,7 @@ test.describe('WhyTrace OSS - トップページ', () => {
 
   test('言語切替が動作する', async ({ page }) => {
     await page.goto('/');
-    await dismissTutorial(page);
+
 
     const langSelector = page.locator('[data-tutorial="language-selector"], [aria-label*="language"], [aria-label*="言語"]').first();
 
@@ -98,7 +89,7 @@ test.describe('WhyTrace OSS - トップページ', () => {
 
   test('分析アプローチの切り替えが動作する', async ({ page }) => {
     await page.goto('/');
-    await dismissTutorial(page);
+
 
     // 「フレームワーク」ボタンをクリック（4M, 5M1Eテキストで特定）
     const frameworkBtn = page.getByRole('button', { name: /4M, 5M1E/ });
@@ -122,7 +113,7 @@ test.describe('WhyTrace OSS - トップページ', () => {
 
   test('完全な分析フロー: 入力→開始', async ({ page }) => {
     await page.goto('/');
-    await dismissTutorial(page);
+
     await page.waitForTimeout(500);
 
     // 1. 業種選択
